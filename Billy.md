@@ -43,7 +43,8 @@ The following field names are the same used by [vCard 4.0](http://tools.ietf.org
 
 ## Rename collections
 
-Rename `legislators` to `people`. This change should be made anyhow to reflect the fact that members of the executive branch sometimes appear in this collection, e.g. city mayors.
+* Rename `legislators` to `people`. This change should be made anyhow to reflect the fact that members of the executive branch sometimes appear in this collection, e.g. city mayors.
+* Rename `districts` to `areas`
 
 ## Add multilingual support
 
