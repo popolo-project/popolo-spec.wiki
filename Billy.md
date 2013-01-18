@@ -68,12 +68,10 @@ To be maximally compatible with Popolo, the `committees` collection should be re
 
 Committees can be related to chambers and to one another through a `parent_id` field. A `parent_ids` field can optionally be implemented to list all the parents of a document.
 
-According to the [W3C organization ontology](http://www.w3.org/TR/vocab-org/#organizational-classification), chambers should be distinguished from committees by each subclassing an organization class, instead of using a `classification` field. In many ORMs, a `_type` field tracks the document's class.
+According to the [W3C organization ontology](http://www.w3.org/TR/vocab-org/#organizational-classification), chambers should be distinguished from committees by each subclassing an organization class, instead of using a `classification` field. In many ORMs, a `_type` field tracks a document's class.
 
 ## Districts conflates district names and post names
 
-In OpenStates, for [DC](https://github.com/sunlightlabs/openstates/blob/master/manual_data/districts/dc.csv), there are two city-wide districts named "At-Large" and "Chairman". In Popolo, this would be more correctly modeled as one district to which multiple posts are related: one "Chairman" and four "Councilmember At-Large" posts.
-
-To solve this issue, posts should be their own documents, which would also make it easier to determine whether a post is vacant.
+In OpenStates, for [DC](https://github.com/sunlightlabs/openstates/blob/master/manual_data/districts/dc.csv), there are two city-wide districts named "At-Large" and "Chairman". In Popolo, this would be more correctly modeled as one district to which multiple posts are related: one "Chairman" and four "Councilmember At-Large" posts. To solve this issue, posts should be their own documents, which would also make it easier to determine whether a post is vacant.
 
 *FYI: A district name in OpenStates can be an integer, a single capital letter (AK), an integer followed by a single capital letter (MN), a roman numeral (PR), a name with an optional number (NH, VT), "At-Large" or "Chairman" (DC).*
