@@ -7,3 +7,7 @@ According to [vCard](http://tools.ietf.org/html/rfc6350), a person may have mult
 ### Relations
 
 According to the [W3C organization ontology](http://www.w3.org/TR/vocab-org/), multiple people can hold a post. In Popolo, only a single person can hold a post.
+
+### Domain and Range
+
+According to the [W3C organization ontology](http://www.w3.org/TR/vocab-org/), a person or an organization can hold a post. In Popolo, only a person can hold a post.
