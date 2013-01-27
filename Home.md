@@ -1,5 +1,5 @@
 ## Data Standard
 
-### Adoption
+### Alignment
 
 * [[Billy]]
