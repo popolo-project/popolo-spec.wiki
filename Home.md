@@ -2,4 +2,8 @@
 
 ### Alignment
 
-* [[Billy]]
+* [[Billy alignment]]
+
+### RDF in other systems
+
+* [[RDF in Drupal]]
