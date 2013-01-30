@@ -2,8 +2,6 @@ The following changes would bring [Billy](https://github.com/sunlightlabs/billy)
 
 ## Rename fields
 
-The following field names are the same used by [vCard 4.0](http://tools.ietf.org/html/rfc6350).
-
 <table>
 <caption>Legislators</caption>
 <thead>
@@ -38,13 +36,14 @@ The following field names are the same used by [vCard 4.0](http://tools.ietf.org
 
 ## Add new fields
 
-* Add `honorific_prefix` to `legislators`
 * `gender` should be a core field not a `+` field
 
 ## Rename collections
 
-* Rename `legislators` to `people`. This change should be made anyhow to reflect the fact that members of the executive branch sometimes appear in this collection, e.g. city mayors.
+* Rename `legislators` to `people`
 * Rename `districts` to `areas`
+
+The first of these changes should be made anyhow to reflect the fact that non-legislators sometimes appear in this collection, e.g. city mayors.
 
 ## Add multilingual support
 
