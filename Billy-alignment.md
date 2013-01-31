@@ -64,14 +64,3 @@ Billy's `districts` collection conflates district names and post names. In OpenS
 * Rename `districts` to `areas` or `popolo_areas`
 
 The first of these changes should be made anyhow to reflect the fact that non-legislators sometimes appear in this collection, e.g. city mayors.
-
-## Add multilingual support
-
-Multilingual support should be added if Billy is to attract greater international, non-English attention. For a website to be available in multiple languages, some MongoDB fields must be translateable. For example, the `name` field on legislators and districts should be a hash, like:
-
-```js
-{
-  en: 'The Right Honourable Stephen Harper',
-  fr: 'Le très honorable Stephen Harper'
-}
-```
