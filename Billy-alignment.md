@@ -34,7 +34,7 @@ The following changes would bring [Billy](https://github.com/sunlightlabs/billy)
 </tbody>
 </table>
 
-## Add new fields
+## Promote fields
 
 * `gender` should be a core field not a `+` field
 
