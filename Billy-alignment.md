@@ -38,24 +38,6 @@ The following changes would bring [Billy](https://github.com/sunlightlabs/billy)
 
 * `gender` should be a core field not a `+` field
 
-## Rename collections
-
-* Rename `legislators` to `people`
-* Rename `districts` to `areas`
-
-The first of these changes should be made anyhow to reflect the fact that non-legislators sometimes appear in this collection, e.g. city mayors.
-
-## Add multilingual support
-
-Multilingual support should be added if Billy is to attract greater international, non-English attention. For a website to be available in multiple languages, some MongoDB fields must be translateable. For example, the `name` field on legislators and districts should be a hash, like:
-
-```js
-{
-  en: 'The Right Honourable Stephen Harper',
-  fr: 'Le très honorable Stephen Harper'
-}
-```
-
 ## Parties should be their own documents
 
 In Billy, you may only say which party elected officials belong to. If Billy wants to support additional features relating to parties, they should be made into their own documents. To be maximally compatible with Popolo, they should appear in the `organizations` collection described below.
@@ -75,3 +57,21 @@ According to the [W3C organization ontology](http://www.w3.org/TR/vocab-org/#org
 Billy's `districts` collection conflates district names and post names. In OpenStates, for [DC](https://github.com/sunlightlabs/openstates/blob/master/manual_data/districts/dc.csv), there are two city-wide districts named "At-Large" and "Chairman". In Popolo, this would be more correctly modeled as one district to which multiple posts are related: one "Chairman" and four "Councilmember At-Large" posts. Making posts their own documents would solve this issue, and also make it easier to know if post is vacant.
 
 *FYI: A district name in OpenStates can be an integer, a single capital letter ([AK](https://github.com/sunlightlabs/openstates/blob/master/manual_data/districts/ak.csv)), an integer followed by a single capital letter ([MN](https://github.com/sunlightlabs/openstates/blob/master/manual_data/districts/mn.csv)), a roman numeral ([PR](https://github.com/sunlightlabs/openstates/blob/master/manual_data/districts/pr.csv)), a name with an optional number ([NH](https://github.com/sunlightlabs/openstates/blob/master/manual_data/districts/nh.csv), [VT](https://github.com/sunlightlabs/openstates/blob/master/manual_data/districts/vt.csv)), "At-Large" or "Chairman" ([DC](https://github.com/sunlightlabs/openstates/blob/master/manual_data/districts/dc.csv)).*
+
+## Rename collections
+
+* Rename `legislators` to `people` or `popolo_people`
+* Rename `districts` to `areas` or `popolo_areas`
+
+The first of these changes should be made anyhow to reflect the fact that non-legislators sometimes appear in this collection, e.g. city mayors.
+
+## Add multilingual support
+
+Multilingual support should be added if Billy is to attract greater international, non-English attention. For a website to be available in multiple languages, some MongoDB fields must be translateable. For example, the `name` field on legislators and districts should be a hash, like:
+
+```js
+{
+  en: 'The Right Honourable Stephen Harper',
+  fr: 'Le très honorable Stephen Harper'
+}
+```
