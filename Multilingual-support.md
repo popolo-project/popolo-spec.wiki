@@ -1,0 +1,1 @@
+Adding multilingual support to the RDF serialization is easy: add the optional [language tag](http://www.w3.org/TR/rdf-concepts/#dfn-plain-literal) to a plain literal.
