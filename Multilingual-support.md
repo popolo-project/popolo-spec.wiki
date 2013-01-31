@@ -1,4 +1,4 @@
-Multilingual support should be added to attract greater international, non-English attention. For a website to be available in multiple languages, some MongoDB fields must be translateable. For example, the `name` field on legislators and districts should be a hash, like:
+Multilingual support should be added to attract greater international, non-English attention. For a website to be available in multiple languages, some MongoDB fields must be translateable. For example, the `name` field on people and organizations should be a hash, like:
 
 ```js
 {
