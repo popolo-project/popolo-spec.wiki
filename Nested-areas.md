@@ -1,0 +1,1 @@
+MapIt supports nested areas through a `parent_area` column on the `mapit_area` table. The [boundary service](https://github.com/rhymeswithcycle/represent-boundaries) used by Billy does not support nested areas, and so neither does Billy.
