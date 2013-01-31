@@ -3,6 +3,7 @@
 ### Non-trivial issues
 
 * [[Multilingual support]]
+* [[Changes over time]]
 * [[How to know if a post is vacant?]]
 * [[Nested areas]]
 * [[Nested organizations]]
