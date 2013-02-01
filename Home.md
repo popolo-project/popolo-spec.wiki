@@ -4,6 +4,7 @@
 
 * [[Multilingual support]]
 * [[Changes over time]]
+* [[Legislative terms]]
 * [[How to know if a post is vacant?]]
 * [[Nested areas]]
 * [[Nested organizations]]
