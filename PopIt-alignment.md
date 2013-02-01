@@ -60,5 +60,4 @@ PopIt [plans](http://popit.mysociety.org/docs/api/schemas/person-and-organisatio
 ### Differences
 
 * Its MongoDB collection is `positions` not `memberships`
-* 
-
+* TODO
