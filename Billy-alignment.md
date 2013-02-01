@@ -81,9 +81,43 @@ According to the [W3C organization ontology](http://www.w3.org/TR/vocab-org/#org
 
 ## Membership
 
-Roles are stored on the `roles` and `old_roles` fields of people, and on the `members` field of committees.
+Roles are stored on the `roles` and `old_roles` fields of people, and on the `members` field of committees. A membership is serialized as an embedded document, so one of the two parties to the membership need not be represented on the embedded document.
 
-[go over `roles`]
+### Common fields
+
+From legislators:
+
+  * `role`
+  * `start_date`
+  * `end_date`
+
+From committees:
+
+  * `role`
+
+### Additional fields
+
+From legislators:
+
+  * `term`
+  * `district`
+  * `party`
+  * `other_parties`
+  * `position`
+
+From committees:
+
+  * `leg_id`
+
+### Differences
+
+From legislators:
+
+  * `state`, `chamber`, `committee` and/or `subcommittee` instead of `organization_id`
+
+From committees:
+
+  * `name` or `legislator` instead of `person_id`
 
 ## Address
 
