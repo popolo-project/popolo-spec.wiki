@@ -49,7 +49,7 @@ Billy supports a fixed hierarchy of legislature, chambers and committees. Howeve
 
 * Its MongoDB collection is `committees` not `organizations` or `popolo_organizations`
 * It implements organizational hierarchy by storing the parent organizations on `state`, `chamber` and `committee` fields. It uses `parent_id` only for the relationship between committees and subcommittees.
-* One of `committee` or `subcommittee` instead of `name`
+* `committee` or `subcommittee` instead of `name`
 * `type` instead of `classification`
 
 ## Membership
