@@ -1,1 +1,1 @@
-Billy assigns all objects to a legislative term and/or session. How should this be modeled more generally?
+Billy assigns all objects to a legislative term and/or session. How should this be modeled more generally? Do we need it?
