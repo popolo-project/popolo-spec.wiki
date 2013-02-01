@@ -121,7 +121,20 @@ From committees:
 
 ## Address
 
-[go over `offices`]
+### Common fields
+
+* `type`
+* `address`
+* `fax`
+
+### Additional fields
+
+* `name`
+* `email`
+
+### Differences
+
+* `phone` instead of `voice`
 
 ## General recommendations
 
