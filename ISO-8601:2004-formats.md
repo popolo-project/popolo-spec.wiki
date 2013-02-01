@@ -15,4 +15,4 @@ where:
 * `h` is an hour digit, from `00` to `23`
 * `m` is a minute digit, from `00` to `59`
 * `s` is a minute digit, from `00` to `59`
-* `T` and `Z` are the literal letters
+* `T` and `Z` are the literal letters "T" and "Z"
