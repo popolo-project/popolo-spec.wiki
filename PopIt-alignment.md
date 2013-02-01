@@ -70,3 +70,9 @@ PopIt [plans](http://popit.mysociety.org/docs/api/schemas/person-and-organisatio
 * `title` instead of `role`
 * `person` instead of `person_id`
 * `organisation` instead of `organisation_id`
+
+## Address
+
+* [PopIt schema](https://github.com/mysociety/popit/blob/master/lib/schemas/contact-detail.js)
+
+PopIt's contact details act as a key-value store, which is not at all like Popolo.
