@@ -1,3 +1,5 @@
+Any additional fields are candidates for new properties in Popolo. All differences must be addressed.
+
 * [List of all PopIt schemas](https://github.com/mysociety/popit/tree/master/lib/schemas)
 
 ## Person
@@ -35,7 +37,18 @@ PopIt defines the following additional fields:
 
 ## Organization
 
-### Differences
+* [PopIt schema](https://github.com/mysociety/popit/blob/master/lib/schemas/organisation.js)
 
+### Common fields
+
+* `name`
+
+### Additional fields
+
+* `slug`
+* `summary`
+* `images`
+
+### Differences
 
 * Its MongoDB collection is `organisations` not `organizations`. However, the United Kingdom [chose](http://www.w3.org/TR/vocab-org/#acknowledgements) the spelling "organization" for its own data. According to [a developer blog](http://www.epimorphics.com/web/wiki/organization-ontology-first-draft), "organization" was chosen, because it is the spelling that is acceptable to all versions of English. American English uses a "z", whereas both "z" and "s" spellings are correct in British English. The "z" spelling is preferred by the <abbr title="Oxford English Dictionary">OED</abbr>.
