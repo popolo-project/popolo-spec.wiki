@@ -15,9 +15,24 @@ Any additional fields are candidates for new properties in Popolo. All differenc
 
 ### Additional fields
 
-* `offices`
-* `office_phone`
-* `office_address`
+* Addresses
+  * `offices`
+  * `office_phone`
+  * `office_address`
+* Relations
+  * `active`
+  * `roles`
+  * `old_roles`
+  * `state`
+  * `chamber`
+  * `district`
+  * `party`
+* Identifiers
+  * `votesmart_id`
+  * `nimsp_candidate_id`
+* Metadata
+  * `created_at`
+  * `updated_at`
 
 ### Differences
 
@@ -65,6 +80,8 @@ Billy should remove its assumption that jurisdictions have upper and lower chamb
 According to the [W3C organization ontology](http://www.w3.org/TR/vocab-org/#organizational-classification), it is recommended for chambers to be distinguished from committees by each subclassing an organization class, instead of using a `classification` field. In many ORMs, a `_type` field tracks a document's class.
 
 ## Membership
+
+Roles are stored on the `roles` and `old_roles` fields of people, and on the `members` field of committees.
 
 [go over `roles`]
 
