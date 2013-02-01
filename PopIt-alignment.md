@@ -6,7 +6,6 @@ A general difference is that PopIt uses MongoDB dates instead of strings.
 
 * [List of all PopIt schemas](https://github.com/mysociety/popit/tree/master/lib/schemas)
 
-
 ## Person
 
 * [PopIt schema](https://github.com/mysociety/popit/blob/master/lib/schemas/person.js)
