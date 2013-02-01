@@ -36,4 +36,4 @@ PopIt defines the following additional fields:
 
 ### Differences
 
-* The MongoDB collection is `organisations` not `organizations`. However, the United Kingdom has chosen the spelling "organization" for its own data. According to [a developer blog](http://www.epimorphics.com/web/wiki/organization-ontology-first-draft), "organization" was chosen, because it is the spelling that is acceptable to all versions of English. American English uses a "z", whereas both "z" and "s" spellings are correct in British English. The "z" spelling is preferred by the <abbr title="Oxford English Dictionary">OED</abbr>.
+* Its MongoDB collection is `organisations` not `organizations`. However, the United Kingdom has chosen the spelling "organization" for its own data. According to [a developer blog](http://www.epimorphics.com/web/wiki/organization-ontology-first-draft), "organization" was chosen, because it is the spelling that is acceptable to all versions of English. American English uses a "z", whereas both "z" and "s" spellings are correct in British English. The "z" spelling is preferred by the <abbr title="Oxford English Dictionary">OED</abbr>.
