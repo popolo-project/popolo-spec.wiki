@@ -2,7 +2,10 @@ Any additional fields are candidates for new properties in Popolo. All differenc
 
 PopIt stores [contact details](https://github.com/mysociety/popit/blob/master/lib/schemas/contact-detail.js) on people. However, this contact information would usually be related to their position in an organization. For example, PopIt would usually store their work address, not their home address. It may therefore be preferable to store contact details on memberships (or, even better, posts).
 
+A general difference is that PopIt uses MongoDB dates instead of strings.
+
 * [List of all PopIt schemas](https://github.com/mysociety/popit/tree/master/lib/schemas)
+
 
 ## Person
 
@@ -32,7 +35,6 @@ PopIt [plans](http://popit.mysociety.org/docs/api/schemas/person-and-organisatio
 * `links.comment` instead of `links.note`
 * `personal_details.date_of_birth` instead of `birth_date`
 * `personal_details.date_of_death` instead of `death_date`
-* PopIt uses MongoDB dates instead of strings
 * PopIt stores images as [image objects](https://github.com/mysociety/popit/blob/master/lib/schemas/image.js)
 
 ## Organization
@@ -60,4 +62,6 @@ PopIt [plans](http://popit.mysociety.org/docs/api/schemas/person-and-organisatio
 ### Differences
 
 * Its MongoDB collection is `positions` not `memberships`
-* TODO
+* `title` instead of `role`
+* `person` instead of `person_id`
+* `organisation` instead of `organisation_id`
