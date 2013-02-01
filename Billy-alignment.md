@@ -1,10 +1,23 @@
 Any additional fields are candidates for new properties in Popolo. All differences must be addressed.
 
-[Billy](https://github.com/sunlightlabs/billy)
+[Billy](https://github.com/sunlightlabs/billy) stores offices on people. However, this contact information would usually be related to their position in an organization. For example, Billy would usually store their work address, not their home address. It may therefore be preferable to store contact details on memberships (or, even better, posts).
 
 * [List of all Billy schemas](https://github.com/sunlightlabs/billy/tree/master/billy/schemas)
 
 ## Person
+
+* [Billy schema](https://github.com/sunlightlabs/billy/blob/master/billy/schemas/person.json)
+* [Billy API schema](https://github.com/sunlightlabs/billy/blob/master/billy/schemas/api/legislator.json)
+
+### Common fields
+
+* `email`
+
+### Additional fields
+
+* `offices`
+* `office_phone`
+* `office_address`
 
 ### Differences
 
@@ -14,7 +27,38 @@ Any additional fields are candidates for new properties in Popolo. All differenc
 * `middle_name` instead of `additional_name`
 * `last_name` instead of `family_name`
 * `suffixes` instead of `honorific_suffix`
+* `photo_url` instead of `image`
+* `sources` instead of `links`
+* `url` is top-level instead of under `links`
 * `gender` should be a core field not a `+` field
+* Billy should not set a `_type` field unless it is necessary
+
+## Organization
+
+Billy supports a fixed hierarchy of legislature, chambers and committees. However, only committees have MongoDB documents; legislatures and chambers are defined in [metadata documents](https://github.com/sunlightlabs/billy/blob/master/billy/schemas/metadata.json).
+
+* [Billy schema](https://github.com/sunlightlabs/billy/blob/master/billy/schemas/committee.json)
+* [Billy API schema](https://github.com/sunlightlabs/billy/blob/master/billy/schemas/api/committee.json)
+
+### Additional fields
+
+* `members`
+* `sources`
+
+### Differences
+
+* Its MongoDB collection is `committees` not `organizations` or `popolo_organizations`
+* It implements organizational hierarchy by storing the parent organizations on `state`, `chamber` and `committee` fields. It uses `parent_id` only for the relationship between committees and subcommittees.
+* One of `committee` or `subcommittee` instead of `name`
+* `type` instead of `classification`
+
+## Membership
+
+[go over `roles`]
+
+## Address
+
+[go over `offices`]
 
 ## Parties should be their own documents
 
