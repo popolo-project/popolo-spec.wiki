@@ -1,5 +1,7 @@
 Any additional fields are candidates for new properties in Popolo. All differences must be addressed.
 
+PopIt stores [contact details](https://github.com/mysociety/popit/blob/master/lib/schemas/contact-detail.js) on people. However, this contact information would usually be related to their position in an organization. For example, PopIt would usually store their work address, not their home address. It may therefore be preferable to store contact details on memberships (or posts).
+
 * [List of all PopIt schemas](https://github.com/mysociety/popit/tree/master/lib/schemas)
 
 ## Person
@@ -15,10 +17,11 @@ Any additional fields are candidates for new properties in Popolo. All differenc
 * [`links`](https://github.com/mysociety/popit/blob/master/lib/schemas/link.js)
 * `links.url`
 
-PopIt also plans to add start dates and end dates to `other_names`.
+PopIt [plans](http://popit.mysociety.org/docs/api/schemas/person-and-organisation) to add start dates and end dates to `other_names`.
 
 ### Additional fields
 
+* `contact_details`
 * `slug`
 * `data`
 * `_internal`
@@ -29,9 +32,8 @@ PopIt also plans to add start dates and end dates to `other_names`.
 * `links.comment` instead of `links.note`
 * `personal_details.date_of_birth` instead of `birth_date`
 * `personal_details.date_of_death` instead of `death_date`
-* `contact_details`
-* PopIt stores an array of [image objects](https://github.com/mysociety/popit/blob/master/lib/schemas/image.js) on `images`
 * PopIt uses MongoDB dates instead of strings
+* PopIt stores images as [image objects](https://github.com/mysociety/popit/blob/master/lib/schemas/image.js)
 
 ## Organization
 
@@ -50,3 +52,13 @@ PopIt also plans to add start dates and end dates to `other_names`.
 ### Differences
 
 * Its MongoDB collection is `organisations` not `organizations`. However, the United Kingdom [chose](http://www.w3.org/TR/vocab-org/#acknowledgements) the spelling "organization" for its own data. According to [a developer blog](http://www.epimorphics.com/web/wiki/organization-ontology-first-draft), "organization" was chosen, because it is the spelling that is acceptable to all versions of English. American English uses a "z", whereas both "z" and "s" spellings are correct in British English. The "z" spelling is preferred by the <abbr title="Oxford English Dictionary">OED</abbr>.
+
+## Membership
+
+* [PopIt schema](https://github.com/mysociety/popit/blob/master/lib/schemas/position.js)
+
+### Differences
+
+* Its MongoDB collection is `positions` not `memberships`
+* 
+
