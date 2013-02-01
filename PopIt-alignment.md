@@ -1,4 +1,4 @@
-* [PopIt schemas](https://github.com/mysociety/popit/tree/master/lib/schemas)
+* [List of all PopIt schemas](https://github.com/mysociety/popit/tree/master/lib/schemas)
 
 ## Person
 
