@@ -31,9 +31,11 @@ PopIt defines the following additional fields:
 * `personal_details.date_of_death` instead of `death_date`
 * `contact_details`
 * PopIt stores an array of [image objects](https://github.com/mysociety/popit/blob/master/lib/schemas/image.js) on `images`
+* PopIt uses MongoDB dates instead of strings
 
 ## Organization
 
 ### Differences
+
 
 * Its MongoDB collection is `organisations` not `organizations`. However, the United Kingdom [chose](http://www.w3.org/TR/vocab-org/#acknowledgements) the spelling "organization" for its own data. According to [a developer blog](http://www.epimorphics.com/web/wiki/organization-ontology-first-draft), "organization" was chosen, because it is the spelling that is acceptable to all versions of English. American English uses a "z", whereas both "z" and "s" spellings are correct in British English. The "z" spelling is preferred by the <abbr title="Oxford English Dictionary">OED</abbr>.
