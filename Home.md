@@ -1,5 +1,7 @@
 ## Data Standard
 
+* [[ISO 8601:2004 formats]]
+
 ### Non-trivial issues
 
 * [[Multilingual support]]
