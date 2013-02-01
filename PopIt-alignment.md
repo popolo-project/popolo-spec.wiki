@@ -19,8 +19,6 @@ PopIt also plans to add start dates and end dates to `other_names`.
 
 ### Additional fields
 
-PopIt defines the following additional fields:
-
 * `slug`
 * `data`
 * `_internal`
