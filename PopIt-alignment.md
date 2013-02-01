@@ -58,6 +58,11 @@ PopIt [plans](http://popit.mysociety.org/docs/api/schemas/person-and-organisatio
 
 * [PopIt schema](https://github.com/mysociety/popit/blob/master/lib/schemas/position.js)
 
+### Common fields
+
+* `start_date`
+* `end_date`
+
 ### Differences
 
 * Its MongoDB collection is `positions` not `memberships`
