@@ -1,4 +1,4 @@
-Dates should be in the format:
+Dates should be in one of the following formats:
 
 * `YYYY`
 * `YYYY-MM`
