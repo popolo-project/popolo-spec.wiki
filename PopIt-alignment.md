@@ -1,6 +1,6 @@
 Any additional fields are candidates for new properties in Popolo. All differences must be addressed.
 
-PopIt stores [contact details](https://github.com/mysociety/popit/blob/master/lib/schemas/contact-detail.js) on people. However, this contact information would usually be related to their position in an organization. For example, PopIt would usually store their work address, not their home address. It may therefore be preferable to store contact details on memberships (or posts).
+PopIt stores [contact details](https://github.com/mysociety/popit/blob/master/lib/schemas/contact-detail.js) on people. However, this contact information would usually be related to their position in an organization. For example, PopIt would usually store their work address, not their home address. It may therefore be preferable to store contact details on memberships (or, even better, posts).
 
 * [List of all PopIt schemas](https://github.com/mysociety/popit/tree/master/lib/schemas)
 
