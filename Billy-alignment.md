@@ -1,41 +1,19 @@
-The following changes would bring [Billy](https://github.com/sunlightlabs/billy) closer to the Popolo data standard.
+Any additional fields are candidates for new properties in Popolo. All differences must be addressed.
 
-## Rename fields
+[Billy](https://github.com/sunlightlabs/billy)
 
-<table>
-<caption>Legislators</caption>
-<thead>
-<tr>
-<th>From</th>
-<th>To</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td><code>full_name</code></td>
-<td><code>name</code></td>
-</tr>
-<tr>
-<td><code>first_name</code></td>
-<td><code>given_name</code></td>
-</tr>
-<tr>
-<td><code>middle_name</code></td>
-<td><code>additional_name</code></td>
-</tr>
-<tr>
-<td><code>last_name</code></td>
-<td><code>family_name</code></td>
-</tr>
-<tr>
-<td><code>suffixes</code></td>
-<td><code>honorific_suffix</code></td>
-</tr>
-</tbody>
-</table>
+* [List of all Billy schemas](https://github.com/sunlightlabs/billy/tree/master/billy/schemas)
 
-## Promote fields
+## Person
 
+### Differences
+
+* Its MongoDB collection is `legislators` not `people` or `popolo_people`. This change should be made anyhow to reflect the fact that non-legislators sometimes appear in this collection, e.g. city mayors.
+* `full_name` instead of `name`
+* `first_name` instead of `given_name`
+* `middle_name` instead of `additional_name`
+* `last_name` instead of `family_name`
+* `suffixes` instead of `honorific_suffix`
 * `gender` should be a core field not a `+` field
 
 ## Parties should be their own documents
@@ -60,7 +38,4 @@ Billy's `districts` collection conflates district names and post names. In OpenS
 
 ## Rename collections
 
-* Rename `legislators` to `people` or `popolo_people`
 * Rename `districts` to `areas` or `popolo_areas`
-
-The first of these changes should be made anyhow to reflect the fact that non-legislators sometimes appear in this collection, e.g. city mayors.
