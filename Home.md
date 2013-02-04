@@ -1,25 +1,3 @@
-## Data Standard
+* [[Data standard]]
+* [[API specification]]
 
-* [[ISO 8601:2004 formats]]
-
-### Non-trivial issues
-
-* [[Multilingual support]]
-* [[Changes over time]]
-* [[Legislative terms]]
-* [[Nested areas]]
-
-#### Closed
-
-* [[How to know if a post is vacant?]]
-* [[Nested organizations]]
-
-### Alignment
-
-* [[Billy alignment]]
-* [[PopIt alignment]]
-
-### RDF in other systems
-
-* [[RDF in the database]]
-* [[RDF in Drupal]]
