@@ -6,9 +6,8 @@
 
 ## PopIt
 
-PopIt tracks historical people through a `personal_details.date_of_death` field, similar to Popolo.
-
-PopIt has an [open issue](https://github.com/mysociety/popit/issues/235) about historical organizations.
+* PopIt tracks historical people through a `personal_details.date_of_death` field, similar to Popolo.
+* PopIt has an [open issue](https://github.com/mysociety/popit/issues/235) about historical organizations.
 
 ## OpenStates
 
