@@ -1,6 +1,16 @@
-1. To represent a previously held Post, it is recommended to create an identical Membership with an `org:memberDuring` property. PopIt's `positions` collection and Billy's `roles` and `old_roles` fields map to memberships.
+1. People may change over time. The `other_names` field handles name changes. An `other_genders` field is [proposed](https://github.com/opennorth/popolo-standard/issues/3) to handle gender changes. There is no current use case for tracking changes in a person's other properties, e.g. contact information.
+
+1. To represent a previously held Post, it is recommended to create an identical Membership with an `org:memberDuring` property.
+
+1. Organizations, posts, areas and people may be added and removed (alive or dead, active or dissolved) over time. Start and end dates ([or an `active` field](https://github.com/opennorth/popolo-standard/issues/9)) can keep track of which instances are extant, as is done for memberships, organizations and people.
+
+## PopIt
+
+PopIt tracks historical people through a `personal_details.date_of_death` field, similar to Popolo, and has an [open issue](https://github.com/mysociety/popit/issues/235) about historical organizations.
 
 ## OpenStates
+
+The [Legislators API](http://openstates.org/api/legislators/) tracks historical legislators with an `active` field. This field determines whether or not a person is in office, not whether the person is alive or dead. Popolo would answer this question by checking if a person holds any current memberships or posts.
 
 The [Committee API](http://openstates.org/api/committees/) only tracks current committees. In the context of US states, historical committee memberships are hard to track, given the general lack of start and end dates for memberships and the frequency of changes to a committee's composition. OpenStates deletes empty and old committees from the `committees` collection, but leaves old memberships on the `old_roles` field of legislator documents. However, if good data were available, OpenStates is open to patching Billy to support historical committees and memberships.
 
