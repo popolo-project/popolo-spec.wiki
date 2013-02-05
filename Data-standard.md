@@ -2,7 +2,6 @@
 
 ## Non-trivial issues
 
-* [[Choice of identifier]]
 * [[Multilingual support]]
 * [[Changes over time]]
 * [[Legislative terms]]
@@ -10,6 +9,7 @@
 
 ### Closed
 
+* [[Choice of identifier]]
 * [[How to know if a post is vacant?]]
 * [[Nested organizations]]
 
