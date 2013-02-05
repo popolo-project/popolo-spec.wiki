@@ -27,4 +27,6 @@ Adding multilingual support to the RDF serialization is easy: just add a [langua
 
 Multilingual support may justify a `Role` class. Maintaining translations on each Post and Membership would be too great a burden; it would be easier to have a `Role` class with a translatable `name` field.
 
-Gender and telephone type are taken from code lists. Organization classifications and address types should be taken from controlled vocabularies, which may or may not provide translations of its terms.
+Organization classifications and address types should be taken from controlled vocabularies, which may or may not provide translations of its terms.
+
+Gender and telephone type are taken from code lists and are expected to be formatted by the application.
