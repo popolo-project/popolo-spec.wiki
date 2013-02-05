@@ -9,7 +9,7 @@ Multilingual support should be added to attract greater international, non-Engli
 
 Adding multilingual support to the RDF serialization is easy: just add a [language tag](http://www.w3.org/TR/rdf-concepts/#dfn-plain-literal) to a plain literal.
 
-The current candidate fields for multilingual support are:
+## Translation candidates
 
 * Person
   * name
