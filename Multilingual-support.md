@@ -29,4 +29,4 @@ Multilingual support may justify a `Role` class. Maintaining translations on eac
 
 Organization classifications and address types should be taken from controlled vocabularies, which may or may not provide translations of its terms.
 
-Gender and telephone type are taken from code lists and are expected to be formatted by the application.
+Genders and telephone types are taken from code lists and are expected to be formatted by the application.
