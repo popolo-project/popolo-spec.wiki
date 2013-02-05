@@ -11,7 +11,7 @@
 
 ## OpenStates
 
-The [Legislators API](http://openstates.org/api/legislators/) tracks historical legislators with an `active` field. This field determines whether or not a person is in office, not whether the person is alive or dead. Popolo would answer this question by checking if a person holds any current memberships or posts.
+The [Legislators API](http://openstates.org/api/legislators/) tracks historical legislators with an `active` field. This field determines whether or not a person is in office, not whether the person is alive or dead. Popolo would answer this question by checking if a person holds any current memberships or posts. Legislators sometimes set a `sworn_in_date` field.
 
 The [Committee API](http://openstates.org/api/committees/) only tracks current committees. In the context of US states, historical committee memberships are hard to track, given the general lack of start and end dates for memberships and the frequency of changes to a committee's composition. OpenStates deletes empty and old committees from the `committees` collection, but leaves old memberships on the `old_roles` field of legislator documents. However, if good data were available, OpenStates is open to patching Billy to support historical committees and memberships.
 
