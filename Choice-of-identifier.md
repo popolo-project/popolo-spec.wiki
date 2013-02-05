@@ -1,0 +1,1 @@
+MongoDB will automatically assign a 12-byte ID, which comes out to a 24-character hexadecimal string. Billy sets the ID to the uppercase jurisdiction, followed by a one-letter code for the document type, like "L" for legislators, and a six-digit number.
