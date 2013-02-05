@@ -2,6 +2,7 @@
 
 ## Non-trivial issues
 
+* [[Choice of identifier]]
 * [[Multilingual support]]
 * [[Changes over time]]
 * [[Legislative terms]]
