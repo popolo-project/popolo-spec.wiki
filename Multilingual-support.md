@@ -8,3 +8,23 @@ Multilingual support should be added to attract greater international, non-Engli
 ```
 
 Adding multilingual support to the RDF serialization is easy: just add a [language tag](http://www.w3.org/TR/rdf-concepts/#dfn-plain-literal) to a plain literal.
+
+The current candidate fields for multilingual support are:
+
+* Person
+  * name
+  * one-line biography
+  * biography
+  * external links, e.g. for Wikipedia links in different languages
+* Organization
+  * name
+* Address
+  * postal address
+* Post
+  * role
+* Membership
+  * role
+
+Multilingual support may justify a `Role` class. Maintaining translations on each Post and Membership would be too great a burden; it would be easier to have a `Role` class with a translatable `name` field.
+
+Gender and telephone type are taken from code lists. Organization classifications and address types should be taken from controlled vocabularies, which may or may not provide translations of its terms.
