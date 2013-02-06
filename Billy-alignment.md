@@ -134,13 +134,40 @@ Billy supports a fixed hierarchy of legislature, chambers and committees. Howeve
 
 * `members`
 * `sources`
+* `+description`
+* `+meetings_info`
+* `+session`
+* `+status`
+* Contact information
+  * `comm_type`
+  * `contact_info`
+  * `+comm_type`
+  * `+contact_info`
+  * `+office_hours`
+  * `+office_phone`
+* Personnel
+  * `aide`
+  * `+aide`
+  * `+secretary`
+* Identifiers
+  * `votesmart_id`
+  * `+az_committee_id`
+* Codes
+  * `+action_code`
+  * `+code`
+* Internal?
+  * `_all_ids`
+  * `_code`
+  * `_guid`
 
 ### Differences
 
 * Its MongoDB collection is `committees` not `organizations` or `popolo_organizations`
-* It implements organizational hierarchy by storing the parent organizations on `state`, `chamber` and `committee` fields. It uses `parent_id` only for the relationship between committees and subcommittees.
+* It implements organizational hierarchy by storing the parent organizations on `country`, `level`, `state`, `chamber` and `committee` fields. It uses `parent_id` only for the relationship between committees and subcommittees.
 * `committee` or `subcommittee` instead of `name`
-* `type` instead of `classification`
+* `+short_name` instead of `other_names`
+* `type` or `+type` instead of `classification`
+* Billy should not set a `_type` field unless it is necessary
 
 ### Recommendations
 
@@ -174,35 +201,38 @@ From committees:
 
 From legislators:
 
-  * `country`
-  * `level`
-  * `state`
-  * `chamber`
-  * `district`
-  * `committee`
-  * `subcommittee`
-  * `committee_id`
-  * `term`
-  * `party`
-  * `other_parties` (few cases)
-  * `type`
-  * `position`
-  * `+active`
-  * `+legislator`
+* `country`
+* `level`
+* `state`
+* `chamber`
+* `district`
+* `committee`
+* `subcommittee`
+* `committee_id`
+* `term`
+* `party`
+* `other_parties` (few cases)
+* `type`
+* `position`
+* `+active`
+* `+legislator`
 
 From committees:
 
-  * `leg_id`
+* `leg_id`
+* `_code`
+* `_guid`
+* `+chamber`
 
 ### Differences
 
 From legislators:
 
-  * `state`, `chamber`, `committee` and/or `subcommittee` instead of `organization_id`
+* `state`, `chamber`, `committee` and/or `subcommittee` instead of `organization_id`
 
 From committees:
 
-  * `name` or `legislator` instead of `person_id`
+* `name` or `legislator` instead of `person_id`
 
 * Scrapers sometimes set `sworn_in_date`, which should be the `start_date` on a membership
 
