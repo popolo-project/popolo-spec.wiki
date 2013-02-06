@@ -16,3 +16,7 @@ where:
 * `m` is a minute digit, from `00` to `59`
 * `s` is a minute digit, from `00` to `59`
 * `T` and `Z` are the literal uppercase letters "T" and "Z"
+
+To validate a "date and time of day" representation, the following regular expression is sufficient:
+
+    ^[0-9]{4}((-[0-9]{2}){0,2}|(-[0-9]{2}){2}(T[0-9]{2}(:[0-9]{2}(:[0-9]{2})?)?Z)?)$
