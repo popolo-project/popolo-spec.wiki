@@ -115,7 +115,7 @@ Any additional fields are candidates for new properties in Popolo. All differenc
 * `suffixes`, `suffix` or `+suffix` instead of `honorific_suffix`
 * `nickname` instead of `other_names`
 * `+gender` instead of `gender`
-* `+email` or `+email_address` instead of `email` (few cases)
+* `+email` or `+email_address` instead of `email`
 * `occupation`, `+occupation` or `+profession` instead of `summary`
 * `+biography` instead of `biography`
 * `photo_url`, `+photo`, `+image_url` or `+img_url` instead of `image`
@@ -211,7 +211,7 @@ From legislators:
 * `committee_id`
 * `term`
 * `party`
-* `other_parties` (few cases)
+* `other_parties`
 * `type`
 * `position`
 * `+active`
