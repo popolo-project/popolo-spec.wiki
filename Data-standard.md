@@ -5,6 +5,7 @@
 * [[Multilingual support]]
 * [[Changes over time]]
 * [[Legislative terms]]
+* [[Classification issues]]
 * [[Nested areas]]
 
 ### Closed
