@@ -15,24 +15,94 @@ Any additional fields are candidates for new properties in Popolo. All differenc
 
 ### Additional fields
 
-* Addresses
+* Offices
   * `offices`
-  * `office_phone`
-  * `office_address`
+  * `+capitol_office`
+  * `+district_offices`
+  * `+office`
+  * `+contact_form`
+  * Telephone numbers
+    * `office_phone`, which seems to be equal to one of the office's `phone`
+    * `+phone`
+    * `+bis_phone`
+    * `+business_phone`
+    * `+capital_phone`
+    * `+capitol_phone`
+    * `+district_phone`
+    * `+fax`
+    * `+fax_number`
+    * `+home_phone`
+    * `+office_fax`
+    * `+office_phone`
+    * `+other_phone`
+    * `+phone_number`
+    * `+capitol_office.phone`
+    * `+district_offices.phone`
+  * Addresses
+    * `office_address`, which seems to be equal to one of the office's `address`
+    * `+address`
+    * `+capital_address`
+    * `+capitol_address`
+    * `+city`
+    * `+county`
+    * `+district_address`
+    * `+full_address`
+    * `+office_address`
+    * `+office_loc`
+    * `+room`
+    * `+zip`
+    * `+zipcode`
+    * `+capitol_office.street`
+    * `+capitol_office.zip`
+    * `+capitol_office.city`
+    * `+district_offices.street`
+    * `+district_offices.zip`
+    * `+district_offices.city`
 * Relations
   * `active`
   * `roles`
   * `old_roles`
+  * `country`
+  * `level`
   * `state`
   * `chamber`
   * `district`
   * `party`
-* Identifiers
-  * `votesmart_id`
+  * `+district`
+  * `+disctict_name`
+  * `+district_name`
+  * `+party`
+  * `+resident_county`
+  * `+role`
+  * `+start_year`
+  * `+sworn_in_date`
+  * `+town_represented`
+  * `+end_date`
+* Links
+  * `sources.retrieved`
+  * `sources.+page`
+* Crosswalk identifiers
+  * `nimsp_id`
   * `nimsp_candidate_id`
+  * `transparencydata_id`
+  * `votesmart_id`
+  * `+oregon_member_id`
 * Metadata
   * `created_at`
   * `updated_at`
+* Miscellaneous
+  * `notice`
+  * `+leg_status`
+  * `+legal_position`
+  * `+notice`
+* Internal?
+  * `_all_ids`
+  * `_code`
+  * `_contributions_start_year`
+  * `_total_contributions`
+  * `_guid`
+  * `_locked_fields`
+  * `_scraped_name`
 
 ### Differences
 
@@ -41,14 +111,17 @@ Any additional fields are candidates for new properties in Popolo. All differenc
 * `first_name` instead of `given_name`
 * `middle_name` instead of `additional_name`
 * `last_name` instead of `family_name`
-* `suffixes` instead of `honorific_suffix`
-* `photo_url` instead of `image`
+* `+title` instead of `honorific_prefix`
+* `suffixes`, `suffix` or `+suffix` instead of `honorific_suffix`
+* `nickname` instead of `other_names`
+* `+gender` instead of `gender`
+* `+email` or `+email_address` instead of `email` (few cases)
+* `occupation`, `+occupation` or `+profession` instead of `summary`
+* `+biography` instead of `biography`
+* `photo_url`, `+photo`, `+image_url` or `+img_url` instead of `image`
 * `sources` instead of `links`
-* `url` is top-level instead of under `links`
-* `gender` should be a core field not a `+` field
+* `url`, `+additional_info_url`, `+facebook_url`, `+leg_url`, `+url` and `+website` are top-level instead of under `links`
 * Billy should not set a `_type` field unless it is necessary
-* Scrapers sometimes set `+title`, which should be `honorific_prefix`
-* Scrapers sometimes set `+facebook_url`, which should be under `links`
 
 ## Organization
 
@@ -101,11 +174,21 @@ From committees:
 
 From legislators:
 
-  * `term`
+  * `country`
+  * `level`
+  * `state`
+  * `chamber`
   * `district`
+  * `committee`
+  * `subcommittee`
+  * `committee_id`
+  * `term`
   * `party`
-  * `other_parties`
+  * `other_parties` (few cases)
+  * `type`
   * `position`
+  * `+active`
+  * `+legislator`
 
 From committees:
 
@@ -135,6 +218,10 @@ From committees:
 
 * `name`
 * `email`
+* `+cellphone`
+* `+home_phone`
+* `+office_phone`
+* `+url`
 
 ### Differences
 
