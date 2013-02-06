@@ -21,43 +21,43 @@ Any additional fields are candidates for new properties in Popolo. All differenc
   * `+district_offices`
   * `+office`
   * `+contact_form`
-  * Telephone numbers
-    * `office_phone`, which seems to be equal to one of the office's `phone`
-    * `+phone`
-    * `+bis_phone`
-    * `+business_phone`
-    * `+capital_phone`
-    * `+capitol_phone`
-    * `+district_phone`
-    * `+fax`
-    * `+fax_number`
-    * `+home_phone`
-    * `+office_fax`
-    * `+office_phone`
-    * `+other_phone`
-    * `+phone_number`
-    * `+capitol_office.phone`
-    * `+district_offices.phone`
-  * Addresses
-    * `office_address`, which seems to be equal to one of the office's `address`
-    * `+address`
-    * `+capital_address`
-    * `+capitol_address`
-    * `+city`
-    * `+county`
-    * `+district_address`
-    * `+full_address`
-    * `+office_address`
-    * `+office_loc`
-    * `+room`
-    * `+zip`
-    * `+zipcode`
-    * `+capitol_office.street`
-    * `+capitol_office.zip`
-    * `+capitol_office.city`
-    * `+district_offices.street`
-    * `+district_offices.zip`
-    * `+district_offices.city`
+* Telephone numbers
+  * `office_phone`, which seems to be equal to one of the office's `phone`
+  * `+phone`
+  * `+bis_phone`
+  * `+business_phone`
+  * `+capital_phone`
+  * `+capitol_phone`
+  * `+district_phone`
+  * `+fax`
+  * `+fax_number`
+  * `+home_phone`
+  * `+office_fax`
+  * `+office_phone`
+  * `+other_phone`
+  * `+phone_number`
+  * `+capitol_office.phone`
+  * `+district_offices.phone`
+* Addresses
+  * `office_address`, which seems to be equal to one of the office's `address`
+  * `+address`
+  * `+capital_address`
+  * `+capitol_address`
+  * `+city`
+  * `+county`
+  * `+district_address`
+  * `+full_address`
+  * `+office_address`
+  * `+office_loc`
+  * `+room`
+  * `+zip`
+  * `+zipcode`
+  * `+capitol_office.street`
+  * `+capitol_office.zip`
+  * `+capitol_office.city`
+  * `+district_offices.street`
+  * `+district_offices.zip`
+  * `+district_offices.city`
 * Relations
   * `active`
   * `roles`
