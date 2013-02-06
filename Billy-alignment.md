@@ -47,8 +47,8 @@ Any additional fields are candidates for new properties in Popolo. All differenc
 * `url` is top-level instead of under `links`
 * `gender` should be a core field not a `+` field
 * Billy should not set a `_type` field unless it is necessary
-* Scrapers sometimes set `title`, which should be `honorific_prefix`
-* Scrapers sometimes set `facebook_url`, which should be under `links`
+* Scrapers sometimes set `+title`, which should be `honorific_prefix`
+* Scrapers sometimes set `+facebook_url`, which should be under `links`
 
 ## Organization
 
