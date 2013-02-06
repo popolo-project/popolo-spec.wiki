@@ -218,14 +218,12 @@ From committees:
 
 * `name`
 * `email`
-* `+cellphone`
-* `+home_phone`
-* `+office_phone`
 * `+url`
 
 ### Differences
 
-* `phone` instead of `voice`
+* `phone`, `+office_phone`, `+home_phone` instead of `voice`
+* `+cellphone` instead of `cell`
 
 ## General recommendations
 
