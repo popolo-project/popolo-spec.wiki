@@ -8,6 +8,8 @@
 
 1. To represent a previously held Post, it is recommended to create an identical Membership with an `org:memberDuring` property.
 
+The [gender over time](https://github.com/opennorth/popolo-standard/issues/3) issues describes the pros and cons of different implementations of tracking changes over time.
+
 ## PopIt
 
 * PopIt tracks historical people through a `personal_details.date_of_death` field, similar to Popolo.
@@ -24,4 +26,4 @@ The [Districts API](http://openstates.org/api/districts/) only exposes current d
 
 ## MapIt
 
-* MapIt has no versioning of areas, so either an old area is updated and its former values are lost, or a new area is created and its history is incomplete.
+* MapIt [has no versioning of areas](https://github.com/mysociety/popit/issues/193#issuecomment-12362672), so either an old area is updated and its former values are lost, or a new area is created and its history is incomplete.
