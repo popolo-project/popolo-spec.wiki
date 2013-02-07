@@ -1,0 +1,1 @@
+How should Popolo set the timezone for time-sensitive information? Billy uses a `capitol_timezone` key in its metadata dictionaries.
