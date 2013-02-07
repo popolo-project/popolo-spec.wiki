@@ -4,6 +4,7 @@
 
 * [[Multilingual support]]
 * [[Changes over time]]
+* [[Time zones]]
 * [[Legislative terms]]
 * [[Classification issues]]
 * [[Nested areas]]
