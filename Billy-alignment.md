@@ -189,7 +189,6 @@ Roles are stored on the `roles` and `old_roles` fields of people, and on the `me
 
 From legislators:
 
-  * `role`
   * `start_date`
   * `end_date`
 
@@ -212,7 +211,6 @@ From legislators:
 * `term`
 * `party`
 * `other_parties`
-* `type`
 * `position`
 * `+active`
 * `+legislator`
@@ -229,6 +227,7 @@ From committees:
 From legislators:
 
 * `state`, `chamber`, `committee` and/or `subcommittee` instead of `organization_id`
+* `type` instead of `role`
 
 From committees:
 
