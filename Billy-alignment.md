@@ -62,8 +62,8 @@ Any additional fields are candidates for new properties in Popolo. All differenc
   * `active`
   * `roles`
   * `old_roles`
-  * `country`
-  * `level`
+  * `country` (always `us`)
+  * `level` (always `state`)
   * `state`
   * `chamber`
   * `district`
