@@ -200,8 +200,8 @@ From committees:
 
 From legislators:
 
-* `country`
-* `level`
+* `country` (always `us`)
+* `level` (always `state`)
 * `state`
 * `chamber`
 * `district`
