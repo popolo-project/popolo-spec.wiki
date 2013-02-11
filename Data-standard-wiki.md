@@ -6,6 +6,7 @@
 * [[Changes over time]]
 * [[Legislative terms]]
 * [[Classification issues]]
+* [[Managing duplicates]]
 * [[Nested areas]]
 
 ### Closed
