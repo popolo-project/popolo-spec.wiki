@@ -1,8 +1,10 @@
 Any additional fields are candidates for new properties in Popolo. All differences must be addressed.
 
-[Billy](https://github.com/sunlightlabs/billy) stores offices on people. However, this contact information would usually be related to their position in an organization. For example, Billy would usually store their work address, not their home address. It may therefore be preferable to store contact details on memberships (or, even better, posts).
+[Billy](https://github.com/sunlightlabs/billy) stores offices on people. However, this contact information would usually be related to their position in an organization. For example, Billy would usually store their work address, not their home address. It may therefore be preferable to store contact details on posts.
 
 * [List of all Billy schemas](https://github.com/sunlightlabs/billy/tree/master/billy/schemas)
+
+The following Billy fields were discovered using the [Variety](https://github.com/variety/variety) MongoDB schema analyzer.
 
 ## Person
 
