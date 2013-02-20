@@ -67,7 +67,7 @@ PopIt [plans](http://popit.mysociety.org/docs/api/schemas/person-and-organisatio
 ### Differences
 
 * Its MongoDB collection is `positions` not `memberships` or `popolo_memberships`
-* `title` instead of `role`
+* `title` instead of `name` or `role`, depending on usage
 * `person` instead of `person_id`
 * `organisation` instead of `organisation_id`
 
