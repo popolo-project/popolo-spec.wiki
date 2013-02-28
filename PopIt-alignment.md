@@ -30,7 +30,6 @@ PopIt [plans](http://popit.mysociety.org/docs/api/schemas/person-and-organisatio
 
 ### Differences
 
-* Its MongoDB collection is not `popolo_people`
 * `other_names.comment` instead of `other_names.note`
 * `links.comment` instead of `links.note`
 * `personal_details.date_of_birth` instead of `birth_date`
@@ -53,7 +52,7 @@ PopIt [plans](http://popit.mysociety.org/docs/api/schemas/person-and-organisatio
 
 ### Differences
 
-* Its MongoDB collection is `organisations` not `organizations` or `popolo_organizations`. However, the United Kingdom [chose](http://www.w3.org/TR/vocab-org/#acknowledgements) the spelling "organization" for its own data. According to [a developer blog](http://www.epimorphics.com/web/wiki/organization-ontology-first-draft), "organization" was chosen, because it is the spelling that is acceptable to all versions of English. American English uses a "z", whereas both "z" and "s" spellings are correct in British English. The "z" spelling is preferred by the <abbr title="Oxford English Dictionary">OED</abbr>.
+* Its MongoDB collection is `organisations` not `organizations`. However, the United Kingdom [chose](http://www.w3.org/TR/vocab-org/#acknowledgements) the spelling "organization" for its own data. According to [a developer blog](http://www.epimorphics.com/web/wiki/organization-ontology-first-draft), "organization" was chosen, because it is the spelling that is acceptable to all versions of English. American English uses a "z", whereas both "z" and "s" spellings are correct in British English. The "z" spelling is preferred by the <abbr title="Oxford English Dictionary">OED</abbr>.
 
 ## Membership
 
@@ -66,7 +65,7 @@ PopIt [plans](http://popit.mysociety.org/docs/api/schemas/person-and-organisatio
 
 ### Differences
 
-* Its MongoDB collection is `positions` not `memberships` or `popolo_memberships`
+* Its MongoDB collection is `positions` not `memberships`
 * `title` instead of `name` or `role`, depending on usage
 * `person` instead of `person_id`
 * `organisation` instead of `organisation_id`
