@@ -11,7 +11,6 @@
 
 ### Closed
 
-* [[Choice of identifier]]
 * [[How to know if a post is vacant?]]
 * [[Nested organizations]]
 
