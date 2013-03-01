@@ -38,7 +38,7 @@ It is still possible to describe:
 
 It is still possible to easily find:
 
-* all people currently holding a post in an organization
+* all people currently holding posts in an organization
 
 It is now possible to describe:
 
