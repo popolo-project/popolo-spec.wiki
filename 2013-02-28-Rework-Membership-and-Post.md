@@ -119,6 +119,8 @@ The only denormalization is the `role` field, which can't be helped, because you
 
 *Note that there is no `post_id` for her mere membership on the committee.*
 
+*Note: You do not need to create a post for the position of Chair; do it if it's important for you to know when that position is vacant, for example.*
+
 ```json
 // Committee
 {
