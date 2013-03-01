@@ -13,6 +13,10 @@
 * [[Managing duplicates]]
 * [[Nested areas]]
 
+### New classes
+
+* [[Area]]
+
 ### Closed
 
 * [[How to know if a post is vacant?]]
