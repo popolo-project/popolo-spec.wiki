@@ -18,11 +18,12 @@ There is also significant overlap in responsibility between the Membership and P
 
 ## Proposal
 
+**Update:** I had previously written that Post and Membership become embedded documents on Organization and Person. However, that makes it very expensive in MongoDB to determine all current members of an organization, since it doesn't have rich subdocument query support.
+
 A Post is, in many ways, a special Membership. It's a Membership that hangs around even when one of the parties is no longer part of the relation. The following proposal models a Post as something special about a Membership, instead of as something independent of a Membership as we have currently.
 
 **Summary of changes:**
 
-* Posts and memberships are now embedded documents on people and organizations, respectively. Neither needs to explicitly reference the party in the relationship in which they are embedded, e.g. posts do not need an `organization_id` to point to the organization in which they are embedded.
 * A Post no longer has a `person_id` property.
 * Post gains `start_date` and `end_date` properties, to refer to the posts creation and elimination (if `start_date` and `end_date` are unclear, we can mint new terms)
 * Membership gains an optional `post_id` property.
@@ -33,6 +34,10 @@ It is still possible to describe:
 * a simple membership, e.g. "John Doe is a member of the XYZ Party"
 * an appointment, e.g. "John Doe is Member of Parliament for Avalon"
 * a vacant post
+
+It is still possible to find:
+
+* all people with current positions in an organization easily
 
 It is now possible to describe:
 
@@ -67,45 +72,42 @@ The only denormalization is the `role` field, which can't be helped, because you
     }
   ]
 }
-```
 
-```json
 {
   "id": "2",
-  "name": "Mr. John Q. Public, Esq.",
-  "memberships": [
-    {
-      "id": "5",
-      "role": "Member of Parliament",
-      "organization_id": "1",
-      "post_id": "4",
-      "start_date": "2000-01",
-      "end_date": "2004-01-01"
-    },
-    {
-      "id": "6",
-      "role": "Member of Parliament",
-      "organization_id": "1",
-      "post_id": "4",
-      "start_date": "2011-01-01"
-    }
-  ]
+  "name": "Mr. John Q. Public, Esq."
 }
-```
 
-```json
+{
+  "id": "5",
+  "role": "Member of Parliament",
+  "organization_id": "1",
+  "person_id": "2",
+  "post_id": "4",
+  "start_date": "2000-01",
+  "end_date": "2004-01-01"
+}
+{
+  "id": "6",
+  "role": "Member of Parliament",
+  "organization_id": "1",
+  "person_id": "2",
+  "post_id": "4",
+  "start_date": "2011-01-01"
+}
+
 {
   "id": "7",
-  "name": "Jane Q. Citizen",
-  "memberships": [
-    {
-      "id": "8",
-      "role": "Member of Parliament",
-      "organization_id": "1",
-      "post_id": "4",
-      "start_date": "2011-01-01"
-    }
-  ]
+  "name": "Jane Q. Citizen"
+}
+
+{
+  "id": "8",
+  "role": "Member of Parliament",
+  "organization_id": "1",
+  "person_id": "7",
+  "post_id": "4",
+  "start_date": "2011-01-01"
 }
 ```
 
