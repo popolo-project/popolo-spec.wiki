@@ -20,3 +20,10 @@ The Area class should have properties for:
 1. parent area
 
     >Ontario is part of Canada.
+
+***
+
+This is the beginning of a draft for a survey of existing standards.
+
+* [`schema:Place`](http://schema.org/Place) can describe a hierarchy of areas with `schema:containedIn`.
+* [`schema:GeoShape`](http://schema.org/GeoShape) uses [GeoRSS](http://georss.org/Main_Page).
