@@ -18,12 +18,13 @@ There is also significant overlap in responsibility between the Membership and P
 
 ## Proposal
 
-**Update:** I had previously written that Post and Membership become embedded documents on Organization and Person. However, that makes it very expensive in MongoDB to determine all current members of an organization, since it doesn't have rich subdocument query support.
+**Update:** I had previously proposed that a Membership is now an embedded document on Person. However, that makes it very expensive in MongoDB to determine all current members of an organization, since it doesn't have rich subdocument query support.
 
 A Post is, in many ways, a special Membership. It's a Membership that hangs around even when one of the parties is no longer part of the relation. The following proposal models a Post as something special about a Membership, instead of as something independent of a Membership as we have currently.
 
 **Summary of changes:**
 
+* Posts are now embedded documents on organizations. Posts do not need an `organization_id` to point to the organization in which they are embedded.
 * A Post no longer has a `person_id` property.
 * Post gains `start_date` and `end_date` properties, to refer to the posts creation and elimination (if `start_date` and `end_date` are unclear, we can mint new terms)
 * Membership gains an optional `post_id` property.
@@ -133,23 +134,22 @@ The only denormalization is the `role` field, which can't be helped, because you
 ```json
 {
   "id": "7",
-  "name": "Jane Q. Citizen",
-  "memberships": [
-    {
-      "id": "11",
-      "role": "Member",
-      "organization_id": "9",
-      "start_date": "2009-01-01",
-      "start_date": "2012-12-31"
-    },
-    {
-      "id": "11",
-      "role": "Chair",
-      "organization_id": "9",
-      "post_id": "10",
-      "start_date": "2013-01-01"
-    }
-  ]
+  "name": "Jane Q. Citizen"
+}
+
+{
+  "id": "11",
+  "role": "Member",
+  "organization_id": "9",
+  "start_date": "2009-01-01",
+  "start_date": "2012-12-31"
+}
+{
+  "id": "11",
+  "role": "Chair",
+  "organization_id": "9",
+  "post_id": "10",
+  "start_date": "2013-01-01"
 }
 ```
 
