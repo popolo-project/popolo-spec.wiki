@@ -12,6 +12,8 @@ The Membership and Post models have proven the hardest to get right. From [the s
 
 * a Post held by more than one Person, without overcomplicating the JSON schema [*[issue 16]*](https://github.com/opennorth/popolo-standard/issues/16)
 
+* the date on which the Person currently holding a Post starting holding it
+
 There is also significant overlap in responsibility between the Membership and Post classes, leading to confusion as to when one, the other or both are required or recommended by a particular use case.
 
 ## Proposal
@@ -35,27 +37,29 @@ It is now possible to describe:
 * a historical Post
 * a previously held Post
 * multiple people holding the same post, e.g. "Tom, Dick and Harry timeshare the position of Member of Parliament for Avalon"
+* the date on which the Person currently holding a Post starting holding it
 
 The only denormalization is the `role` field, which can't be helped, because you need it on the Membership for simple memberships, and you need it on the Post in the absence of a person holding the post.
 
 ### Example 1
 
-* Mr. John Q. Public, Esq. is Member of Parliament for Avalon from 2000 to 2004, and then again from 2011.
 * The Post of Member of Parliament for Annapolis is historical.
+* Mr. John Q. Public, Esq. was previously Member of Parliament for Avalon from 2000 to 2004, and is now again as of 2011.
+* Also starting in 2011, Jane Q. Citizen timeshares as Member of Parliament for Avalon.
 
 ```json
 {
-  "id": "17cc67093475061e3d95369d",
+  "id": "1",
   "name": "House of Commons",
   "posts": [
     {
-      "id": "37cc67093475061e3d95369d",
+      "id": "3",
       "label": "Member of Parliament for Annapolis",
       "role": "Member of Parliament",
       "end_date": "1914"
     },
     {
-      "id": "47cc67093475061e3d95369d",
+      "id": "4",
       "label": "Member of Parliament for Avalon",
       "role": "Member of Parliament"
     }
@@ -65,23 +69,81 @@ The only denormalization is the `role` field, which can't be helped, because you
 
 ```json
 {
-  "id": "27cc67093475061e3d95369d",
+  "id": "2",
   "name": "Mr. John Q. Public, Esq.",
   "memberships": [
     {
-      "id": "57cc67093475061e3d95369d",
+      "id": "5",
       "role": "Member of Parliament",
-      "organization_id": "17cc67093475061e3d95369d",
-      "post_id": "47cc67093475061e3d95369d",
+      "organization_id": "1",
+      "post_id": "4",
       "start_date": "2000-01",
       "end_date": "2004-01-01"
     },
     {
-      "id": "47cc67093475061e3d95369d",
+      "id": "6",
       "role": "Member of Parliament",
-      "organization_id": "17cc67093475061e3d95369d",
-      "post_id": "47cc67093475061e3d95369d",
+      "organization_id": "1",
+      "post_id": "4",
       "start_date": "2011-01-01"
+    }
+  ]
+}
+```
+
+```json
+{
+  "id": "7",
+  "name": "Jane Q. Citizen",
+  "memberships": [
+    {
+      "id": "8",
+      "role": "Member of Parliament",
+      "organization_id": "1",
+      "post_id": "4",
+      "start_date": "2011-01-01"
+    }
+  ]
+}
+```
+
+### Example 2
+
+* Jane Q. Citizen is promoted from member of the Committee on Small Animals to chair.
+
+*Note that there is no `post_id` for her mere membership on the committee.*
+
+```json
+{
+  "id": "9",
+  "name": "Committee on Small Animals",
+  "posts": [
+    {
+      "id": "10",
+      "role": "Chair"
+    }
+  ]
+}
+```
+
+```json
+{
+  "id": "7",
+  "name": "Jane Q. Citizen",
+  "memberships": [
+    {
+      "id": "11",
+      "role": "Member",
+      "organization_id": "9",
+      "start_date": "2009-01-01",
+      "start_date": "2012-12-31"
+    },
+    {
+      "id": "11",
+      "role": "Chair",
+      "organization_id": "9",
+      "post_id": "10",
+      "start_date": "2013-01-01"
     }
   ]
 }
