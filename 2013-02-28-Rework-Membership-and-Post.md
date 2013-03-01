@@ -47,7 +47,7 @@ It is now possible to describe:
 * multiple people holding the same post, e.g. "Tom, Dick and Harry timeshare the position of Member of Parliament for Avalon"
 * the date on which the Person currently holding a Post starting holding it
 
-The only denormalization is the `role` field, which can't be helped, because you need it on the Membership for simple memberships, and you need it on the Post in the absence of a person holding the post.
+The only denormalization is the `role` field, which can't be helped, because you need it on the Membership for simple memberships, and you need it on the Post in the absence of a Person holding the Post.
 
 ### Example 1
 
