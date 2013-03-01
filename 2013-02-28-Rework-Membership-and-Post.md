@@ -146,7 +146,7 @@ The only denormalization is the `role` field, which can't be helped, because you
   "organization_id": "9",
   "person_id": "7",
   "start_date": "2009-01-01",
-  "start_date": "2012-12-31"
+  "end_date": "2012-12-31"
 }
 {
   "id": "11",
