@@ -161,4 +161,4 @@ The only denormalization is the `role` field, which can't be helped, because you
 
 ## Comments?
 
-*
+* What are the advantages of having the `posts` embedded in the `organisation`? It would seem to make listing all posts with a certain `role` harder.
