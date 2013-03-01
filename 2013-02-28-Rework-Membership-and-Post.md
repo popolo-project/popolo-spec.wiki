@@ -14,6 +14,8 @@ The Membership and Post models have proven the hardest to get right. From [the s
 
 * the date on which the Person currently holding a Post starting holding it
 
+It was also impossible to find the previous holder of a Post.
+
 There is also significant overlap in responsibility between the Membership and Post classes, leading to confusion as to when one, the other or both are required or recommended by a particular use case.
 
 ## Proposal
@@ -38,6 +40,8 @@ It is now possible to describe:
 * a previously held Post
 * multiple people holding the same post, e.g. "Tom, Dick and Harry timeshare the position of Member of Parliament for Avalon"
 * the date on which the Person currently holding a Post starting holding it
+
+And it is possible to determine the previous holder of a post.
 
 The only denormalization is the `role` field, which can't be helped, because you need it on the Membership for simple memberships, and you need it on the Post in the absence of a person holding the post.
 
