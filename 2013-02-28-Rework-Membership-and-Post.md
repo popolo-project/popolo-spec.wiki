@@ -36,9 +36,9 @@ It is still possible to describe:
 * an appointment, e.g. "John Doe is Member of Parliament for Avalon"
 * a vacant post
 
-It is still possible to find:
+It is still possible to easily find:
 
-* all people with current positions in an organization easily
+* all people currently holding a post in an organization
 
 It is now possible to describe:
 
