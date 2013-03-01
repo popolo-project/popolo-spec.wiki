@@ -18,7 +18,9 @@ There is also significant overlap in responsibility between the Membership and P
 
 ## Proposal
 
-A Post is, in many ways, a special Membership. It's a Membership that hangs around even when one of the parties is no longer part of the relation. The following proposal models a Post as something special about a Membership, instead of as something independent of a Membership as we have currently. Summary of changes:
+A Post is, in many ways, a special Membership. It's a Membership that hangs around even when one of the parties is no longer part of the relation. The following proposal models a Post as something special about a Membership, instead of as something independent of a Membership as we have currently.
+
+**Summary of changes:**
 
 * Posts and memberships are now embedded documents on people and organizations, respectively. Neither needs to explicitly reference the party in the relationship in which they are embedded, e.g. posts do not need an `organization_id` to point to the organization in which they are embedded.
 * A Post no longer has a `person_id` property.
