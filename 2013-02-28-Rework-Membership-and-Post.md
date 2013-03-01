@@ -143,6 +143,7 @@ The only denormalization is the `role` field, which can't be helped, because you
 }
 {
   "id": "11",
+  "role": "Member",
   "organization_id": "9",
   "person_id": "7",
   "start_date": "2009-01-01",
