@@ -117,9 +117,11 @@ The only denormalization is the `role` field, which can't be helped, because you
 
 * Jane Q. Citizen is promoted from member of the Committee on Small Animals to chair.
 
-*Note that there is no `post_id` for her mere membership on the committee.*
+**Important notes:**
 
-*Note: In your own implementation, you do not need to create a post for the position of Chair; do it if it's important for your use case to determine when that position is vacant, for example.*
+* There is no `post_id` for her mere membership on the committee.
+* There is no `role` of "Member" for her mere membership on the committee: the fact that the Membership object exists already implies that she fulfills a role of member on the committee.
+* In your own implementation, you do not need to create a post for the position of Chair if you don't want to; do it if it's important for your use case to determine when that position is vacant, for example.
 
 ```json
 // Committee
@@ -141,8 +143,8 @@ The only denormalization is the `role` field, which can't be helped, because you
 }
 {
   "id": "11",
-  "role": "Member",
   "organization_id": "9",
+  "person_id": "7",
   "start_date": "2009-01-01",
   "start_date": "2012-12-31"
 }
@@ -150,6 +152,7 @@ The only denormalization is the `role` field, which can't be helped, because you
   "id": "11",
   "role": "Chair",
   "organization_id": "9",
+  "person_id": "7",
   "post_id": "10",
   "start_date": "2013-01-01"
 }
