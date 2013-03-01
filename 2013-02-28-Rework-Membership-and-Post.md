@@ -56,7 +56,7 @@ The only denormalization is the `role` field, which can't be helped, because you
 * Also starting in 2011, Jane Q. Citizen timeshares as Member of Parliament for Avalon.
 
 ```json
-# Organization
+// Organization
 {
   "id": "1",
   "name": "House of Commons",
@@ -75,7 +75,7 @@ The only denormalization is the `role` field, which can't be helped, because you
   ]
 }
 
-# Mr. John Q. Public, Esq. and memberships
+// Mr. John Q. Public, Esq. and memberships
 {
   "id": "2",
   "name": "Mr. John Q. Public, Esq."
@@ -98,7 +98,7 @@ The only denormalization is the `role` field, which can't be helped, because you
   "start_date": "2011-01-01"
 }
 
-# Jane Q. Citizen and memberships
+// Jane Q. Citizen and memberships
 {
   "id": "7",
   "name": "Jane Q. Citizen"
@@ -120,7 +120,7 @@ The only denormalization is the `role` field, which can't be helped, because you
 *Note that there is no `post_id` for her mere membership on the committee.*
 
 ```json
-# Committee
+// Committee
 {
   "id": "9",
   "name": "Committee on Small Animals",
@@ -132,7 +132,7 @@ The only denormalization is the `role` field, which can't be helped, because you
   ]
 }
 
-# Jane Q. Citizen and memberships
+// Jane Q. Citizen and memberships
 {
   "id": "7",
   "name": "Jane Q. Citizen"
