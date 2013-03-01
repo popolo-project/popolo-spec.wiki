@@ -38,9 +38,7 @@ It is now possible to describe:
 
 The only denormalization is the `role` field, which can't be helped, because you need it on the Membership for simple memberships, and you need it on the Post in the absence of a person holding the post.
 
-### Draft
-
-In MongoDB, a Post <em class="rfc2119">must</em> be an embedded document on an Organization.
+### Examples
 
 ```json
 {
@@ -61,8 +59,6 @@ In MongoDB, a Post <em class="rfc2119">must</em> be an embedded document on an O
   ]
 }
 ```
-
-In MongoDB, a Membership <em class="rfc2119">must</em> be an embedded document on a Person.
 
 ```json
 {
