@@ -1,3 +1,5 @@
+This is the beginning of a draft for a Popolo Area class.
+
 ## 1. Scope
 
 <dl>
@@ -7,7 +9,7 @@
 
 ## 2. Use Cases & Requirements
 
-<h2 id="Area">2.5. Area</h2>
+<h2 id="Area">2.1. Area</h2>
 
 The Area class should have properties for:
 
