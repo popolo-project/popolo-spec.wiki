@@ -7,7 +7,7 @@
 
 ## 2. Use Cases & Requirements
 
-<h2 id="Area">2.X. Area</h2>
+<h2 id="Area">2.5. Area</h2>
 
 The Area class should have properties for:
 
