@@ -38,7 +38,10 @@ It is now possible to describe:
 
 The only denormalization is the `role` field, which can't be helped, because you need it on the Membership for simple memberships, and you need it on the Post in the absence of a person holding the post.
 
-### Examples
+### Example 1
+
+* Mr. John Q. Public, Esq. is Member of Parliament for Avalon from 2000 to 2004, and then again from 2011.
+* The Post of Member of Parliament for Annapolis is historical.
 
 ```json
 {
@@ -70,15 +73,15 @@ The only denormalization is the `role` field, which can't be helped, because you
       "role": "Member of Parliament",
       "organization_id": "17cc67093475061e3d95369d",
       "post_id": "47cc67093475061e3d95369d",
-      "start_date": "1970-01",
-      "end_date": "1974-01-01"
+      "start_date": "2000-01",
+      "end_date": "2004-01-01"
     },
     {
       "id": "47cc67093475061e3d95369d",
       "role": "Member of Parliament",
       "organization_id": "17cc67093475061e3d95369d",
       "post_id": "47cc67093475061e3d95369d",
-      "start_date": "1978-01-01"
+      "start_date": "2011-01-01"
     }
   ]
 }
