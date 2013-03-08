@@ -16,7 +16,6 @@
 ### New classes
 
 * [[Area]]
-* [[Legislation]]
 
 ### Closed
 
