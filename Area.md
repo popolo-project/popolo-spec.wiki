@@ -1,4 +1,4 @@
-This is the beginning of a draft for a Popolo Area class.
+This is the beginning of a draft for a Popolo Area class. See [issue #21](https://github.com/opennorth/popolo-standard/issues/21).
 
 ## 1. Scope
 
