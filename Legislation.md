@@ -10,6 +10,7 @@ This is a stub to collect research on the topic. Popolo is not currently conside
 * [PlainSite](http://www.plainsite.org/)
   * [Database format proposal](http://www.plainsite.org/contact/contribute.html)
   * [News Challenge submission](https://www.newschallenge.org/open/open-government/submission/plainsite-gold-standard/)
+* [Ciudadano Inteligente BillIt](https://github.com/ciudadanointeligente/billit-api)
 
 ## Issues
 
