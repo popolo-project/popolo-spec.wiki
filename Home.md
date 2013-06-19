@@ -17,11 +17,6 @@
 
 * [[Area]]
 
-### Closed
-
-* [[How to know if a post is vacant?]]
-* [[Nested organizations]]
-
 ## Alignment
 
 * [[Billy alignment]]
