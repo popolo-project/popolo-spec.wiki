@@ -18,10 +18,6 @@
 
 * [[Area]]
 
-## Alignment
-
-* [[PopIt alignment]]
-
 ## RDF in other systems
 
 * [[RDF in the database]]
