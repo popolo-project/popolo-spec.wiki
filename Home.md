@@ -12,10 +12,6 @@
 * [[Changes over time]]
 * [[Classification issues]]
 
-### New classes
-
-* [[Area]]
-
 ## RDF in other systems
 
 * [[RDF in the database]]
