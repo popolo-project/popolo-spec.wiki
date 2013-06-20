@@ -8,7 +8,6 @@
 
 ## Non-trivial issues
 
-* [[Changes over time]]
 * [[Classification issues]]
 
 ## RDF in other systems
