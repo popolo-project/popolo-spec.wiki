@@ -8,7 +8,6 @@
 
 ## Non-trivial issues
 
-* [[Multilingual support]]
 * [[Changes over time]]
 * [[Classification issues]]
 
