@@ -113,52 +113,6 @@ The only denormalization is the `role` field, which can't be helped, because you
 }
 ```
 
-### Example 2
-
-* Jane Q. Citizen is promoted from member of the Committee on Small Animals to chair.
-
-**Important notes:**
-
-* There is no `post_id` for her mere membership on the committee.
-* There is no `role` of "Member" for her mere membership on the committee: the fact that the Membership object exists already implies that she fulfills a role of member on the committee.
-* In your own implementation, you do not need to create a post for the position of Chair if you don't want to; do it if it's important for your use case to determine when that position is vacant, for example.
-
-```json
-// Committee
-{
-  "id": "9",
-  "name": "Committee on Small Animals",
-  "posts": [
-    {
-      "id": "10",
-      "role": "Chair"
-    }
-  ]
-}
-
-// Jane Q. Citizen and memberships
-{
-  "id": "7",
-  "name": "Jane Q. Citizen"
-}
-{
-  "id": "11",
-  "role": "Member",
-  "organization_id": "9",
-  "person_id": "7",
-  "start_date": "2009-01-01",
-  "end_date": "2012-12-31"
-}
-{
-  "id": "11",
-  "role": "Chair",
-  "organization_id": "9",
-  "person_id": "7",
-  "post_id": "10",
-  "start_date": "2013-01-01"
-}
-```
-
 ## Comments?
 
 * What are the advantages of having the `posts` embedded in the `organisation`? It would seem to make listing all posts with a certain `role` harder.
