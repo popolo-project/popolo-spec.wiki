@@ -1,5 +1,6 @@
 * [StratML](http://www.aiim.org/Research-and-Publications/Standards/Committees/StratML) for strategic plans and performance reports
 * [Data Documentation Initiative](http://www.ddialliance.org/) metadata specification for the social and behavioral sciences
+* [Humanitarian eXchange Language](http://hxl.humanitarianresponse.info/ns/index.html) *in progress* [W3C Emergency Information CG](http://lists.w3.org/Archives/Public/public-emergency/)
 
 ## Elections
 
