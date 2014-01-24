@@ -1,0 +1,22 @@
+* [StratML](http://www.aiim.org/Research-and-Publications/Standards/Committees/StratML) for strategic plans and performance reports
+* [Data Documentation Initiative](http://www.ddialliance.org/) metadata specification for the social and behavioral sciences
+
+## Elections
+
+* [Voting Information Project](http://votinginfoproject.github.io/vip-specification/)
+* [OASIS Election Markup Language](http://docs.oasis-open.org/election/eml/v7.0/cs01/eml-v7.0-cs01.html) *did not finish*
+* [IEEE Common Data Format for Election Equipment](http://grouper.ieee.org/groups/1622/) *in progress*
+* [OpenElections](https://github.com/openelections/specs/wiki)
+
+## Discovery
+
+* [Web Host Metadata](http://tools.ietf.org/html/rfc6415)
+* [XRD](http://en.wikipedia.org/wiki/Extensible_Resource_Descriptor)
+
+## Licensing
+
+* [`dc:accessRights`](http://dublincore.org/documents/dcmi-terms/#terms-accessRights)
+* [`dc:license`](http://dublincore.org/documents/dcmi-terms/#terms-license)
+* [`dc:rights`](http://dublincore.org/documents/dcmi-terms/#terms-rights)
+* [Creative Commons Rights Expression Language](http://wiki.creativecommons.org/CcREL)
+* [Describing Copyright in RDF](http://creativecommons.org/ns#)
