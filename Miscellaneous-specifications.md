@@ -21,3 +21,7 @@
 * [`dc:rights`](http://dublincore.org/documents/dcmi-terms/#terms-rights)
 * [Creative Commons Rights Expression Language](http://wiki.creativecommons.org/CcREL)
 * [Describing Copyright in RDF](http://creativecommons.org/ns#)
+
+## Crosswalks
+
+* [Dublin Core, National Oceanic and Atmospheric Administration (NOAA) Federal Geographic Data Committee (FGDC), MARC 21](http://www.coris.noaa.gov/data/examples/MetadataCrosswalk.pdf)
