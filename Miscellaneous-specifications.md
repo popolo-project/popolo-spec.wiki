@@ -2,17 +2,21 @@
 * [Data Documentation Initiative](http://www.ddialliance.org/) metadata specification for the social and behavioral sciences
 * [Humanitarian eXchange Language](http://hxl.humanitarianresponse.info/ns/index.html) *in progress* [W3C Emergency Information CG](http://lists.w3.org/Archives/Public/public-emergency/)
 
+## Alerts
+
+* [Common Alerting Protocol](http://docs.oasis-open.org/emergency/cap/v1.2/CAP-v1.2-os.html) [examples](http://cap-validator.appspot.com/)
+
+## Discovery
+
+* [Web Host Metadata](http://tools.ietf.org/html/rfc6415)
+* [XRD](http://en.wikipedia.org/wiki/Extensible_Resource_Descriptor)
+
 ## Elections
 
 * [Voting Information Project](http://votinginfoproject.github.io/vip-specification/)
 * [OASIS Election Markup Language](http://docs.oasis-open.org/election/eml/v7.0/cs01/eml-v7.0-cs01.html) *did not finish*
 * [IEEE Common Data Format for Election Equipment](http://grouper.ieee.org/groups/1622/) *in progress*
 * [OpenElections](https://github.com/openelections/specs/wiki)
-
-## Discovery
-
-* [Web Host Metadata](http://tools.ietf.org/html/rfc6415)
-* [XRD](http://en.wikipedia.org/wiki/Extensible_Resource_Descriptor)
 
 ## Licensing
 
