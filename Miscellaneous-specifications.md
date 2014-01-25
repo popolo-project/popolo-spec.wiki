@@ -4,7 +4,7 @@
 
 ## Alerts
 
-* [Common Alerting Protocol](http://docs.oasis-open.org/emergency/cap/v1.2/CAP-v1.2-os.html) [examples](http://cap-validator.appspot.com/)
+* [Common Alerting Protocol](http://docs.oasis-open.org/emergency/cap/v1.2/CAP-v1.2-os.html): [examples](http://cap-validator.appspot.com/)
 
 ## Discovery
 
