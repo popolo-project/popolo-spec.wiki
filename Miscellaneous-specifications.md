@@ -22,6 +22,10 @@
 * [Creative Commons Rights Expression Language](http://wiki.creativecommons.org/CcREL)
 * [Describing Copyright in RDF](http://creativecommons.org/ns#)
 
+## Country-specific
+
+* [US Federal Geographic Data Committee](http://www.fgdc.gov/standards/projects/index_html) geospatial
+
 ## Crosswalks
 
 * [Dublin Core, National Oceanic and Atmospheric Administration (NOAA) Federal Geographic Data Committee (FGDC), MARC 21](http://www.coris.noaa.gov/data/examples/MetadataCrosswalk.pdf)
