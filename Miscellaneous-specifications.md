@@ -26,6 +26,10 @@
 * [Creative Commons Rights Expression Language](http://wiki.creativecommons.org/CcREL)
 * [Describing Copyright in RDF](http://creativecommons.org/ns#)
 
+## Media
+
+* [PBCore](http://www.pbcore.org/documentation) public broadcasting, [elements](http://pbcore.org/elements), [attributes](http://pbcore.org/v2/attributes), [diagram](http://pbcore.org/wp-content/uploads/PBCoreDiagram-v2.jpg), [XSD](http://www.pbcore.org/xsd/pbcore-2.0.xsd)
+
 ## Country-specific
 
 * [US Federal Geographic Data Committee](http://www.fgdc.gov/standards/projects/index_html) geospatial
