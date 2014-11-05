@@ -1,7 +1,3 @@
-* [StratML](http://www.aiim.org/Research-and-Publications/Standards/Committees/StratML) for strategic plans and performance reports
-* [Data Documentation Initiative](http://www.ddialliance.org/) metadata specification for the social and behavioral sciences
-* [Humanitarian eXchange Language](http://hxl.humanitarianresponse.info/ns/index.html) *in progress* [W3C Emergency Information CG](http://lists.w3.org/Archives/Public/public-emergency/)
-
 ## Alerts
 
 * [Common Alerting Protocol](http://docs.oasis-open.org/emergency/cap/v1.2/CAP-v1.2-os.html): [examples](http://cap-validator.appspot.com/)
@@ -10,6 +6,10 @@
 
 * [Web Host Metadata](http://tools.ietf.org/html/rfc6415)
 * [XRD](http://en.wikipedia.org/wiki/Extensible_Resource_Descriptor)
+
+## Documents
+
+* [StratML](http://www.aiim.org/Research-and-Publications/Standards/Committees/StratML) for strategic plans and performance reports
 
 ## Elections
 
@@ -33,6 +33,11 @@
 ## Country-specific
 
 * [US Federal Geographic Data Committee](http://www.fgdc.gov/standards/projects/index_html) geospatial
+
+## Sector-specific
+
+* [Data Documentation Initiative](http://www.ddialliance.org/) metadata specification for the social and behavioral sciences
+* [Humanitarian eXchange Language](http://hxl.humanitarianresponse.info/ns/index.html) *in progress* [W3C Emergency Information CG](http://www.w3.org/community/emergency/)
 
 ## Crosswalks
 
