@@ -4,7 +4,7 @@
 
 ## Contracts
 
-* [Payments Ontology](http://data.gov.uk/resources/payments): Data Cube for payments
+* [Payments Ontology](http://data.gov.uk/resources/payments)
 * [Open Contracting](http://www.open-contracting.org/)
 * [Public Contracts Ontology](http://code.google.com/p/public-contracts-ontology/) by the [Czech OpenData initiative](http://www.opendata.cz/): mostly covered by Open Contracting, extended by [Public Procurement Ontology (PPROC)](http://contsem.unizar.es/def/sector-publico/pproc.html)
 * [OASIS LegalXML](http://www.legalxml.org/): [eContracts technical committee](https://www.oasis-open.org/committees/tc_home.php?wg_abbrev=legalxml-econtracts) and [specification](http://docs.oasis-open.org/legalxml-econtracts/CS01/legalxml-econtracts-specification-1.0.html): for marking up contract text, uses DC for metadata
