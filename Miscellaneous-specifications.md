@@ -14,9 +14,9 @@
 ## Elections
 
 * [Voting Information Project](http://votinginfoproject.github.io/vip-specification/)
-* [OASIS Election Markup Language](http://docs.oasis-open.org/election/eml/v7.0/cs01/eml-v7.0-cs01.html) *did not finish*
-* [IEEE Common Data Format for Election Equipment](http://grouper.ieee.org/groups/1622/) *in progress*
 * [OpenElections](https://github.com/openelections/specs/wiki)
+* [IEEE Common Data Format for Election Equipment](http://grouper.ieee.org/groups/1622/) *in progress*
+* [OASIS Election Markup Language](http://docs.oasis-open.org/election/eml/v7.0/cs01/eml-v7.0-cs01.html) *did not finish*
 
 ## Rights
 
