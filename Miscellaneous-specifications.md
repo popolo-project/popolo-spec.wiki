@@ -2,6 +2,15 @@
 
 * [Common Alerting Protocol](http://docs.oasis-open.org/emergency/cap/v1.2/CAP-v1.2-os.html): [examples](http://cap-validator.appspot.com/)
 
+## Contracts
+
+* [Payments Ontology](http://data.gov.uk/resources/payments): Data Cube for payments
+* [Open Contracting](http://www.open-contracting.org/): contract-specific metadata
+* [Public Contracts Ontology](http://code.google.com/p/public-contracts-ontology/) by the [Czech OpenData initiative](http://www.opendata.cz/): contract-specific metadata, mostly covered by Open Contracting
+* [OASIS LegalXML](http://www.legalxml.org/): [eContracts technical committee](https://www.oasis-open.org/committees/tc_home.php?wg_abbrev=legalxml-econtracts) and [specification](http://docs.oasis-open.org/legalxml-econtracts/CS01/legalxml-econtracts-specification-1.0.html): for marking up contract text, uses DC for metadata
+* Other [contract](http://lov.okfn.org/dataset/lov/details/vocabularySpace_Contracts.html) ontologies
+
+
 ## Discovery
 
 * [RFC 5785: Defining Well-Known Uniform Resource Identifiers (URIs)](http://tools.ietf.org/html/rfc5785)
