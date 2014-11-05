@@ -6,9 +6,11 @@
 
 * [RFC 5785: Defining Well-Known Uniform Resource Identifiers (URIs)](http://tools.ietf.org/html/rfc5785)
 * [RFC 6415: Web Host Metadata](http://tools.ietf.org/html/rfc6415)
-* [XRD](http://en.wikipedia.org/wiki/Extensible_Resource_Descriptor)
+* [eXtensible Resource Descriptor (XRD)](http://en.wikipedia.org/wiki/Extensible_Resource_Descriptor)
 
 ## Documents
+
+See [Issue #13](https://github.com/opennorth/popolo-spec/issues/13)
 
 * [StratML](http://www.aiim.org/Research-and-Publications/Standards/Committees/StratML) for strategic plans and performance reports
 
