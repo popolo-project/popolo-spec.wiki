@@ -45,7 +45,7 @@
 
 ## Sector-specific
 
-* [Data Documentation Initiative](http://www.ddialliance.org/) metadata specification for the social and behavioral sciences
+* [Data Documentation Initiative](http://www.ddialliance.org/) metadata for the social and behavioral sciences
 * [Humanitarian eXchange Language](http://hxl.humanitarianresponse.info/ns/index.html) *in progress* [W3C Emergency Information CG](http://www.w3.org/community/emergency/)
 
 ## Crosswalks
