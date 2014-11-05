@@ -30,7 +30,7 @@
 * [Open Digital Rights Language (odrl)](http://www.w3.org/ns/odrl/2/): [CG](http://www.w3.org/community/odrl/)
 * [License Model (LiMo) Ontology (limoo)](http://data.opendataday.it/LiMo/)
 * [MPEG-21](http://xml.coverpages.org/mpegRights.html)
-* [Publishing Requirements for Industry Standard Metadata (PRISM)](http://www.idealliance.org/specifications/prism-metadata-initiative/prism/specifications): PRISM Usage Rights
+* [Publishing Requirements for Industry Standard Metadata](http://www.idealliance.org/specifications/prism-metadata-initiative/prism/specifications): PRISM Usage Rights
 * [METSRights](http://www.loc.gov/standards/rights/METSRights.xsd)
 * [Comparison of cc, odrl, mpeg-21](http://rhizomik.net/html/~roberto/thesis/html/RightsExpressionLanguages.html#RELsOverview)
 
