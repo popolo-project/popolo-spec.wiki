@@ -21,6 +21,7 @@
 
 See [Issue #13](https://github.com/opennorth/popolo-spec/issues/13)
 
+* [DoCO, the Document Components Ontology](http://purl.org/spar/doco): for marking up document text
 * [StratML](http://www.aiim.org/Research-and-Publications/Standards/Committees/StratML) for strategic plans and performance reports
 
 ## Elections
@@ -29,6 +30,17 @@ See [Issue #13](https://github.com/opennorth/popolo-spec/issues/13)
 * [OpenElections](https://github.com/openelections/specs/wiki)
 * [IEEE Common Data Format for Election Equipment](http://grouper.ieee.org/groups/1622/) *in progress*
 * [OASIS Election Markup Language](http://docs.oasis-open.org/election/eml/v7.0/cs01/eml-v7.0-cs01.html) *did not finish*
+
+## Law
+
+* [CEN MetaLex](http://www.metalex.eu/) representing sources of law and references to sources of law in XML
+* [Finlex Case-law Metadata Schema](http://schema.onki.fi/finlex-oikeus/)
+* [European Case Law Identifier](http://europa.eu/legislation_summaries/justice_freedom_security/judicial_cooperation_in_civil_matters/jl0056_en.htm) uses Dublin Core
+* [PlainSite](http://www.plainsite.org/): [Database format proposal](http://www.plainsite.org/contact/contribute.html) and [News Challenge submission](https://www.newschallenge.org/open/open-government/submission/plainsite-gold-standard/)
+
+## Media
+
+* [PBCore](http://www.pbcore.org/documentation) public broadcasting, [elements](http://pbcore.org/elements), [attributes](http://pbcore.org/v2/attributes), [diagram](http://pbcore.org/wp-content/uploads/PBCoreDiagram-v2.jpg), [XSD](http://www.pbcore.org/xsd/pbcore-2.0.xsd)
 
 ## Rights
 
@@ -45,10 +57,6 @@ See [Issue #13](https://github.com/opennorth/popolo-spec/issues/13)
 * [Publishing Requirements for Industry Standard Metadata](http://www.idealliance.org/specifications/prism-metadata-initiative/prism/specifications): PRISM Usage Rights
 * [METSRights](http://www.loc.gov/standards/rights/METSRights.xsd)
 * [Comparison of cc, odrl, MPEG-21](http://rhizomik.net/html/~roberto/thesis/html/RightsExpressionLanguages.html#RELsOverview)
-
-## Media
-
-* [PBCore](http://www.pbcore.org/documentation) public broadcasting, [elements](http://pbcore.org/elements), [attributes](http://pbcore.org/v2/attributes), [diagram](http://pbcore.org/wp-content/uploads/PBCoreDiagram-v2.jpg), [XSD](http://www.pbcore.org/xsd/pbcore-2.0.xsd)
 
 ## Country-specific
 
