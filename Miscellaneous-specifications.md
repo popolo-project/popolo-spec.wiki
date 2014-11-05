@@ -32,7 +32,7 @@
 * [MPEG-21](http://xml.coverpages.org/mpegRights.html)
 * [Publishing Requirements for Industry Standard Metadata](http://www.idealliance.org/specifications/prism-metadata-initiative/prism/specifications): PRISM Usage Rights
 * [METSRights](http://www.loc.gov/standards/rights/METSRights.xsd)
-* [Comparison of cc, odrl, mpeg-21](http://rhizomik.net/html/~roberto/thesis/html/RightsExpressionLanguages.html#RELsOverview)
+* [Comparison of cc, odrl, MPEG-21](http://rhizomik.net/html/~roberto/thesis/html/RightsExpressionLanguages.html#RELsOverview)
 
 ## Media
 
