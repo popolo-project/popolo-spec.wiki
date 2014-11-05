@@ -18,13 +18,21 @@
 * [IEEE Common Data Format for Election Equipment](http://grouper.ieee.org/groups/1622/) *in progress*
 * [OpenElections](https://github.com/openelections/specs/wiki)
 
-## Licensing
+## Rights
 
 * [`dc:accessRights`](http://dublincore.org/documents/dcmi-terms/#terms-accessRights)
 * [`dc:license`](http://dublincore.org/documents/dcmi-terms/#terms-license)
 * [`dc:rights`](http://dublincore.org/documents/dcmi-terms/#terms-rights)
-* [Creative Commons Rights Expression Language](http://wiki.creativecommons.org/CcREL)
-* [Describing Copyright in RDF](http://creativecommons.org/ns#)
+* [Creative Commons Rights Expression Language (cc)](http://creativecommons.org/ns#)
+* [Linked Data Rights (ldr)](http://oeg-dev.dia.fi.upm.es/licensius/static/ldr/)
+* [Open Data Rights Statement Vocabulary (odrs)](http://schema.theodi.org/odrs/)
+* [Copyright Ontology (co)](http://lov.okfn.org/dataset/lov/details/vocabulary_cro.html)
+* [Open Digital Rights Language (odrl)](http://www.w3.org/ns/odrl/2/): [CG](http://www.w3.org/community/odrl/)
+* [License Model (LiMo) Ontology (limoo)](http://data.opendataday.it/LiMo/)
+* [MPEG-21](http://xml.coverpages.org/mpegRights.html)
+* [Publishing Requirements for Industry Standard Metadata (PRISM)](http://www.idealliance.org/specifications/prism-metadata-initiative/prism/specifications): PRISM Usage Rights
+* [METSRights](http://www.loc.gov/standards/rights/METSRights.xsd)
+* [Comparison of cc, odrl, mpeg-21](http://rhizomik.net/html/~roberto/thesis/html/RightsExpressionLanguages.html#RELsOverview)
 
 ## Media
 
