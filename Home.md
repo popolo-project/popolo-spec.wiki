@@ -9,7 +9,7 @@
 * Add to `src/stubs` and `src/data`
 * Update:
   * `Rakefile`: Add to list under default task
-  * `src/terms.md`: Add to list under "Classes", add section
+  * `src/terms.md`: Add to list under "Classes" and add section
 * Add to `examples` (ttl, json), `schemas`, `contexts`, `specs`
 * Update:
   * `_includes/navigation.html`: Add to dropdown
