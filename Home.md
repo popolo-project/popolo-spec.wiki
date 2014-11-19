@@ -16,8 +16,8 @@
   * `specs/index.md`
     * Add definition under "Scope"
     * Add to list under "Classes and properties"
-    * Add to JSON-LD differences under "Serialization" if any
-    * Add to list of properties under "Serialization" if applicable
+    * Add to JSON-LD differences under "Serialization" **if any**
+    * Add to list of properties under "Serialization" **if applicable**
     * Add to table under "JSON schema and examples"
-    * Add to list of properties under "Embedded JSON documents" if applicable
+    * Add to list of properties under "Embedded JSON documents" **if applicable**
   * `index.md`: Add to list of specifications
