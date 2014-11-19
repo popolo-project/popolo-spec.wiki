@@ -7,7 +7,9 @@
 ## Creating a new class
 
 * Add to `src/stubs` and `src/data`
-* Update `Rakefile`, `src/terms.md`
+* Update:
+  * `Rakefile`: Add to list under default task
+  * `src/terms.md`: Add to list under "Classes", add section
 * Add to `examples` (ttl, json), `schemas`, `contexts`, `specs`
 * Update:
   * `_includes/navigation.html`: Add to dropdown
