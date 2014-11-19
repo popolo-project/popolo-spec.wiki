@@ -11,6 +11,7 @@
 * Add to `examples` (ttl, json), `schemas`, `contexts`, `specs`
 * Update:
   * `_includes/navigation.html`: Add to dropdown
+  * `appendices/components.md`: Add to list under "Interoperability"
   * `css/style.css`: Add `.<class>-page` selectors
   * `specs/index.md`
     * Add definition under "Scope"
@@ -20,4 +21,3 @@
     * Add to table under "JSON schema and examples"
     * Add to list of properties under "Embedded JSON documents" if applicable
   * `index.md`: Add to list of specifications
-  * `appendices/components.md`: Add to list under "Interoperability"
