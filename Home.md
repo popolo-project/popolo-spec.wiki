@@ -10,8 +10,8 @@
 * Update `Rakefile`, `src/terms.md`
 * Add to `examples` (ttl, json), `schemas`, `contexts`, `specs`
 * Update:
-  * `_includes/navigation.html`
-  * `css/style.css`
+  * `_includes/navigation.html`: Add to dropdown
+  * `css/style.css`: Add `.<class>-page` selectors
   * `specs/index.md`
     * Add definition under "Scope"
     * Add to list under "Classes and properties"
