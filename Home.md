@@ -19,10 +19,10 @@
   * `css/style.css`: Add `.<class>-page` selectors
   * `specs/index.md`
     * Add definition under "1. Scope"
-    * Add to table under "4. Standard reuse", if any new vocabularies
     * Add to list under "5. Classes and properties"
+    * Add to table under "6.1. JSON schema and examples"
+    * Add to table under "4. Standard reuse", if any new vocabularies
     * Update the [diagram](http://yuml.me/edit/730bfbbb) under "5. Classes and properties", if any new links
     * Add to list of JSON-LD differences under "6. Serialization", including the table, if any new differences
-    * Add to table under "6.1. JSON schema and examples"
     * Add to table under "6.3. Embedded JSON documents", if any new embeddings
   * `index.md`: Add to list of specifications
