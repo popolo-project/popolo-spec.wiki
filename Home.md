@@ -24,5 +24,5 @@
     * Update the [diagram](http://yuml.me/edit/730bfbbb) under "Classes and properties", if any new links
     * Add to list of JSON-LD differences under "Serialization", including the table
     * Add to table under "JSON schema and examples"
-    * Add to list of properties under "Embedded JSON documents" **if applicable**
+    * Add to list of properties under "Embedded JSON documents", if applicable
   * `index.md`: Add to list of specifications
