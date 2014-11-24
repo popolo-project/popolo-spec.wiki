@@ -21,6 +21,7 @@
     * Add definition under "Scope"
     * Add to table under "Standard reuse", if any new vocabularies
     * Add to list under "Classes and properties"
+    * Update the diagram under "Classes and properties", if any new links
     * Add to list of JSON-LD differences under "Serialization", including the table
     * Add to table under "JSON schema and examples"
     * Add to list of properties under "Embedded JSON documents" **if applicable**
