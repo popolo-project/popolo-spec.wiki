@@ -19,6 +19,7 @@
   * `css/style.css`: Add `.<class>-page` selectors
   * `specs/index.md`
     * Add definition under "Scope"
+    * Add to table under "Standard reuse", if any new vocabularies
     * Add to list under "Classes and properties"
     * Add to list of JSON-LD differences under "Serialization", including the table
     * Add to table under "JSON schema and examples"
