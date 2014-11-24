@@ -11,6 +11,9 @@
   * `Rakefile`: Add to list under default task
   * `src/terms.md`: Add to list under "Classes" and add section
 * Add to `examples` (ttl, json), `schemas`, `contexts`, `specs`
+  * Document under "Serialization" in `specs`:
+    * different terms for consistency and clarity
+    * different range for simplicity
 * Update:
   * `_includes/navigation.html`: Add to dropdown
   * `appendices/components.md`: Add to list under "Interoperability"
