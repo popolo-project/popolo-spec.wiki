@@ -21,7 +21,6 @@
     * Add definition under "Scope"
     * Add to list under "Classes and properties"
     * Add to list of JSON-LD differences under "Serialization", including the table
-    * Add to list of properties under "Serialization" **if applicable**
     * Add to table under "JSON schema and examples"
     * Add to list of properties under "Embedded JSON documents" **if applicable**
   * `index.md`: Add to list of specifications
