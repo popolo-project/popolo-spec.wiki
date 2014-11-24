@@ -13,6 +13,7 @@
 * Add to `examples` (ttl, json), `schemas`, `contexts`, `specs`
   * Document under "Standard reuse" different range restrictions for simplicity
   * Document under "Serialization" different terms for consistency and clarity
+  * Add code lists, if any
 * Update:
   * `_includes/navigation.html`: Add to dropdown
   * `appendices/components.md`: Add to list under "Interoperability"
