@@ -18,7 +18,7 @@
   * `appendices/components.md`: Add to list under "Interoperability"
   * `css/style.css`: Add `.<class>-page` selectors
   * `specs/index.md`
-    * Add definition under "Scope"
+    * Add definition under "1. Scope"
     * Add to table under "4. Standard reuse", if any new vocabularies
     * Add to list under "5. Classes and properties"
     * Update the [diagram](http://yuml.me/edit/730bfbbb) under "5. Classes and properties", if any new links
