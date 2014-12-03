@@ -30,7 +30,7 @@ See [Issue #13](https://github.com/opennorth/popolo-spec/issues/13)
 * [OpenElections](https://github.com/openelections/specs/wiki)
 * [Election Data Tables](https://github.com/theodi/election-data-format/blob/gh-pages/tables/index.md) and [Publishing Open Election Data](https://docs.google.com/document/d/1gyPpfod0eGzzutyZuak_xe5ZcY8hcWzH3onTScBoTPU/edit)
 * [IEEE Common Data Format for Election Equipment](http://grouper.ieee.org/groups/1622/) *in progress*
-* [OASIS Election Markup Language](http://docs.oasis-open.org/election/eml/v7.0/cs01/eml-v7.0-cs01.html) *did not finish*
+* [OASIS Election Markup Language](http://docs.oasis-open.org/election/eml/v7.0/cs01/eml-v7.0-cs01.html)
 
 ## Law
 
