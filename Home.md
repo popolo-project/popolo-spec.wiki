@@ -10,7 +10,7 @@
 * Update:
   * `Rakefile`: Add to list under default task
   * `src/terms.md`: Add to list under "Classes" and add section
-* Add to `examples` (ttl, json), `schemas`, `contexts`, `specs`
+* Add to `specs`, `contexts`, `schemas`, `examples` (ttl, json)
   * Document under "Standard reuse" different range restrictions for simplicity
   * Document under "Serialization" different terms for consistency and clarity
   * Add code lists, if any
