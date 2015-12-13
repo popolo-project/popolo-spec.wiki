@@ -31,7 +31,7 @@ See [Issue #13](https://github.com/opennorth/popolo-spec/issues/13)
 * [Election Data Tables](https://github.com/theodi/election-data-format/blob/gh-pages/tables/index.md) and [Publishing Open Election Data](https://docs.google.com/document/d/1gyPpfod0eGzzutyZuak_xe5ZcY8hcWzH3onTScBoTPU/edit)
 * [OASIS Election Markup Language](http://docs.oasis-open.org/election/eml/v7.0/cs01/eml-v7.0-cs01.html)
 * [IEEE Common Data Format for Election Equipment](http://grouper.ieee.org/groups/1622/) *in progress*
-* [Etalab blog post](https://www.etalab.gouv.fr/retour-sur-lopen-data-camp-elections) *search "Datacamp 2015*
+* [Etalab blog post](https://www.etalab.gouv.fr/retour-sur-lopen-data-camp-elections) *search "Datacamp 2015"*
 
 ## Law
 
