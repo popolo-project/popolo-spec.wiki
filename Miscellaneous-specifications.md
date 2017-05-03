@@ -1,36 +1,10 @@
 See [this list of standards](https://docs.google.com/spreadsheets/d/1r7OByH4IeFHzot43nayjlplgEHHW91I4uBIUn59SKgU/edit#gid=0)
 
-## Contracts
-
-* [Payments Ontology](http://data.gov.uk/resources/payments)
-* [Public Contracts Ontology](http://code.google.com/p/public-contracts-ontology/) by the [Czech OpenData initiative](http://www.opendata.cz/): mostly covered by Open Contracting, extended by [Public Procurement Ontology (PPROC)](http://contsem.unizar.es/def/sector-publico/pproc.html)
-* [OASIS LegalXML](http://www.legalxml.org/): [eContracts technical committee](https://www.oasis-open.org/committees/tc_home.php?wg_abbrev=legalxml-econtracts) and [specification](http://docs.oasis-open.org/legalxml-econtracts/CS01/legalxml-econtracts-specification-1.0.html): for marking up contract text, uses DC for metadata
-* [Linked Open Tenders Electronic Daily (LOTED) ontology](http://loted.eu/)
-* [Call for Anything vocabulary](http://vocab.deri.ie/c4n#)
-
 ## Discovery
 
 * [RFC 5785: Defining Well-Known Uniform Resource Identifiers (URIs)](http://tools.ietf.org/html/rfc5785)
 * [RFC 6415: Web Host Metadata](http://tools.ietf.org/html/rfc6415)
 * [eXtensible Resource Descriptor (XRD)](http://en.wikipedia.org/wiki/Extensible_Resource_Descriptor)
-
-## Documents
-
-See [Issue #13](https://github.com/opennorth/popolo-spec/issues/13)
-
-* [DoCO, the Document Components Ontology](http://purl.org/spar/doco): for marking up document text
-* [StratML](http://www.aiim.org/Research-and-Publications/Standards/Committees/StratML) for strategic plans and performance reports
-
-## Law
-
-* [CEN MetaLex](http://www.metalex.eu/) representing sources of law and references to sources of law in XML
-* [Finlex Case-law Metadata Schema](http://schema.onki.fi/finlex-oikeus/)
-* [European Case Law Identifier](http://europa.eu/legislation_summaries/justice_freedom_security/judicial_cooperation_in_civil_matters/jl0056_en.htm) uses Dublin Core
-* [PlainSite](http://www.plainsite.org/): [Database format proposal](http://www.plainsite.org/contact/contribute.html) and [News Challenge submission](https://www.newschallenge.org/open/open-government/submission/plainsite-gold-standard/)
-
-## Media
-
-* [PBCore](http://www.pbcore.org/documentation) public broadcasting, [elements](http://pbcore.org/elements), [attributes](http://pbcore.org/v2/attributes), [diagram](http://pbcore.org/wp-content/uploads/PBCoreDiagram-v2.jpg), [XSD](http://www.pbcore.org/xsd/pbcore-2.0.xsd)
 
 ## Rights
 
@@ -48,13 +22,36 @@ See [Issue #13](https://github.com/opennorth/popolo-spec/issues/13)
 * [METSRights](http://www.loc.gov/standards/rights/METSRights.xsd)
 * [Comparison of cc, odrl, MPEG-21](http://rhizomik.net/html/~roberto/thesis/html/RightsExpressionLanguages.html#RELsOverview)
 
-## Country-specific
+## Documents
 
-* [US Federal Geographic Data Committee](http://www.fgdc.gov/standards/projects/index_html) geospatial
+See [Issue #13](https://github.com/opennorth/popolo-spec/issues/13)
+
+* [DoCO, the Document Components Ontology](http://purl.org/spar/doco): for marking up document text
+* [StratML](http://www.aiim.org/Research-and-Publications/Standards/Committees/StratML) for strategic plans and performance reports
+
+## Contracts
+
+* [Payments Ontology](http://data.gov.uk/resources/payments)
+* [Public Contracts Ontology](http://code.google.com/p/public-contracts-ontology/) by the [Czech OpenData initiative](http://www.opendata.cz/): mostly covered by Open Contracting, extended by [Public Procurement Ontology (PPROC)](http://contsem.unizar.es/def/sector-publico/pproc.html)
+* [OASIS LegalXML](http://www.legalxml.org/): [eContracts technical committee](https://www.oasis-open.org/committees/tc_home.php?wg_abbrev=legalxml-econtracts) and [specification](http://docs.oasis-open.org/legalxml-econtracts/CS01/legalxml-econtracts-specification-1.0.html): for marking up contract text, uses DC for metadata
+* [Linked Open Tenders Electronic Daily (LOTED) ontology](http://loted.eu/)
+* [Call for Anything vocabulary](http://vocab.deri.ie/c4n#)
+
+## Law
+
+* [CEN MetaLex](http://www.metalex.eu/) representing sources of law and references to sources of law in XML
+* [Finlex Case-law Metadata Schema](http://schema.onki.fi/finlex-oikeus/)
+* [European Case Law Identifier](http://europa.eu/legislation_summaries/justice_freedom_security/judicial_cooperation_in_civil_matters/jl0056_en.htm) uses Dublin Core
+* [PlainSite](http://www.plainsite.org/): [Database format proposal](http://www.plainsite.org/contact/contribute.html) and [News Challenge submission](https://www.newschallenge.org/open/open-government/submission/plainsite-gold-standard/)
 
 ## Sector-specific
 
 * [Data Documentation Initiative](http://www.ddialliance.org/) metadata for the social and behavioral sciences
+* [PBCore](http://www.pbcore.org/documentation) public broadcasting, [elements](http://pbcore.org/elements), [attributes](http://pbcore.org/v2/attributes), [diagram](http://pbcore.org/wp-content/uploads/PBCoreDiagram-v2.jpg), [XSD](http://www.pbcore.org/xsd/pbcore-2.0.xsd)
+
+## Country-specific
+
+* [US Federal Geographic Data Committee](http://www.fgdc.gov/standards/projects/index_html) geospatial
 
 ## Crosswalks
 
