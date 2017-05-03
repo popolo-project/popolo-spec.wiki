@@ -1,10 +1,7 @@
-## Alerts
-
-* [Common Alerting Protocol](http://docs.oasis-open.org/emergency/cap/v1.2/CAP-v1.2-os.html): [examples](http://cap-validator.appspot.com/)
+See [this list of standards](https://docs.google.com/spreadsheets/d/1r7OByH4IeFHzot43nayjlplgEHHW91I4uBIUn59SKgU/edit#gid=0)
 
 ## Contracts
 
-* [Open Contracting](http://standard.open-contracting.org/)
 * [Payments Ontology](http://data.gov.uk/resources/payments)
 * [Public Contracts Ontology](http://code.google.com/p/public-contracts-ontology/) by the [Czech OpenData initiative](http://www.opendata.cz/): mostly covered by Open Contracting, extended by [Public Procurement Ontology (PPROC)](http://contsem.unizar.es/def/sector-publico/pproc.html)
 * [OASIS LegalXML](http://www.legalxml.org/): [eContracts technical committee](https://www.oasis-open.org/committees/tc_home.php?wg_abbrev=legalxml-econtracts) and [specification](http://docs.oasis-open.org/legalxml-econtracts/CS01/legalxml-econtracts-specification-1.0.html): for marking up contract text, uses DC for metadata
@@ -23,15 +20,6 @@ See [Issue #13](https://github.com/opennorth/popolo-spec/issues/13)
 
 * [DoCO, the Document Components Ontology](http://purl.org/spar/doco): for marking up document text
 * [StratML](http://www.aiim.org/Research-and-Publications/Standards/Committees/StratML) for strategic plans and performance reports
-
-## Elections
-
-* [Voting Information Project](http://votinginfoproject.github.io/vip-specification/)
-* [OpenElections](https://github.com/openelections/specs/wiki)
-* [Election Data Tables](https://github.com/theodi/election-data-format/blob/gh-pages/tables/index.md) and [Publishing Open Election Data](https://docs.google.com/document/d/1gyPpfod0eGzzutyZuak_xe5ZcY8hcWzH3onTScBoTPU/edit)
-* [OASIS Election Markup Language](http://docs.oasis-open.org/election/eml/v7.0/cs01/eml-v7.0-cs01.html)
-* [IEEE Common Data Format for Election Equipment](http://grouper.ieee.org/groups/1622/) *in progress*
-* [Etalab blog post](https://www.etalab.gouv.fr/retour-sur-lopen-data-camp-elections) *search "Datacamp 2015"*
 
 ## Law
 
@@ -67,7 +55,6 @@ See [Issue #13](https://github.com/opennorth/popolo-spec/issues/13)
 ## Sector-specific
 
 * [Data Documentation Initiative](http://www.ddialliance.org/) metadata for the social and behavioral sciences
-* [Humanitarian eXchange Language](http://hxl.humanitarianresponse.info/ns/index.html) *in progress* [W3C Emergency Information CG](http://www.w3.org/community/emergency/)
 
 ## Crosswalks
 
